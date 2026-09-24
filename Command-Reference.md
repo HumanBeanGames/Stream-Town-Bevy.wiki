@@ -214,7 +214,7 @@ that view. Both modes are visual only: they do not modify navigation, placement,
 | Command | Purpose |
 |---|---|
 | `!vote <option>` | Vote in a technology ballot by number (`!vote 1`, `!vote 2`, or `!vote 3`), in a ruler ballot by player name, or in an event/keep-ruler ballot with `!vote yes` or `!vote no`. |
-| `!event <event type>` | Request a public vote to switch the active community event. Valid types are `fortify`, `prospecting`, `reforestation`, `agricultural`, `pacify`, `awakening`, `economic`, `invasion`, and `marketday`. Requests unlock after the first hour and share a one-hour global cooldown. |
+| `!event <event type>` | Request a public vote to switch the active community event. Valid types are `fortify`, `prospecting`, `reforestation`, `agricultural`, `pacify`, `awakening`, `economic`, `invasion`, and `marketday`. Every event locks switches for one hour after activation. Valid requests also share a one-hour global cooldown. |
 | `!rulervote` | Broadcaster or moderator: start a ruler vote. Being Ruler alone does not grant this command. |
 | `!resign` | Resign as ruler. |
 
@@ -235,7 +235,7 @@ The accepted event requests and their effects are:
 | `!event invasion` | Increase monster-wave size by 50% and double gold from monster kills. |
 | `!event marketday` | Automatically sell gathered overflow for 25% of normal sale value. |
 
-New towns start with **Fortify** for 60 minutes of active town simulation time. The Town Hall fires arrows dealing 3 base damage (a current level 1 Tower arrow deals 2). Starter Fortify expires automatically and preserves its remaining time across saves. After the first hour, `!event fortify` can vote it back on; voted Fortify stays active until replaced. Event commands and queued encounters stay locked during this first hour; ordinary monster waves continue.
+New towns start with **Fortify**, which stays active until another community event replaces it. The Town Hall fires arrows dealing 3 base damage (a current level 1 Tower arrow deals 2). Every event, including initial Fortify, locks switches for one hour of active simulation after it starts; this lock persists across saves. Once another event has run for an hour, `!event fortify` can request a vote to restore it. Queued special encounters remain locked during a new town's first hour; ordinary monster waves continue.
 
 Only one community event is active at a time. A request waits in the reusable vote queue when a
 ruler election is already in progress, then uses the same two-minute ballot panel. A strict

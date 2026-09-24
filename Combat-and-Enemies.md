@@ -22,7 +22,7 @@ The final monster-raid boss uses a different rule: **the larger of 1,000 HP and 
 
 Walls block movement; Gates provide controlled crossings for citizens. Towers automatically fire at nearby enemies every three seconds when a target is available. A level 1 Tower deals **2 damage** per arrow. Each further building level adds 20% of its base damage, rounded down: levels 1–3 deal 2, level 4 deals 3, and level 6 deals 4.
 
-During first-hour **Fortify**, the Town Hall uses the same firing interval with **3 base damage** and 20% of base damage added per further Town Hall level, rounded down. Guardhouses provide a dedicated Defender instead of firing arrows.
+During **Fortify**, the Town Hall uses the same firing interval with **3 base damage** and 20% of base damage added per further Town Hall level, rounded down. Guardhouses provide a dedicated Defender instead of firing arrows.
 
 Only a final hit credited to a living citizen awards monster Gold and kill-quest progress. NPC fighters can receive credit; Tower and Town Hall arrows cannot. This makes citizens important even behind strong fixed defences.
 

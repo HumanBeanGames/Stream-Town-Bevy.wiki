@@ -18,7 +18,7 @@ There is no private purse for normal building and trade commands: spending affec
 
 With the default settings, a day lasts **60 minutes of active town time**, with roughly 40 minutes of daylight and 20 minutes of night. Monster waves arrive during the night. The world also changes season and weather; the town status reports them.
 
-Town simulation pauses while the stream is not publicly live in normal streaming play. Loading an existing town resumes its saved progress, including the remaining first-hour protection. A host can also run a separate offline session.
+Town simulation pauses while the stream is not publicly live in normal streaming play. Loading an existing town resumes its saved progress, including the active event and its remaining switch lock. A host can also run a separate offline session.
 
 ## What to prioritise
 

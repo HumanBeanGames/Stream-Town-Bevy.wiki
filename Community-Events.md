@@ -1,18 +1,18 @@
 # Community events
 
-One community event can be active at a time. These events change the town's balance and are chosen through public votes after the first hour.
+One community event can be active at a time. Every event stays active until a public vote replaces it, and every activation locks event switches for **one hour of active town simulation**. New towns start with Fortify under these same rules.
 
 ## Fortify: starter protection and later votes
 
-A new town starts with **Fortify** for **60 minutes of active town simulation**. During it, the Town Hall shoots arrows with **3 base damage**. A current level 1 Tower shoots for 2 base damage, so the Town Hall's base arrow is 1.5 times a current Tower's. This starter protection expires automatically. After the first hour, anyone can request `!event fortify` to vote the protection back on.
+During **Fortify**, the Town Hall shoots arrows with **3 base damage**. A current level 1 Tower shoots for 2 base damage, so the Town Hall's base arrow is 1.5 times a current Tower's. Fortify has no automatic expiry. Request `!event fortify` to vote it back on after another event has replaced it.
 
-Public event requests and queued special encounters are locked for this first hour. Ordinary night waves continue. Loading a town preserves its elapsed time; it does not grant another full hour of protection.
+Ordinary night waves continue during Fortify. Special encounters are separately locked for a new town's first hour. Loading a town preserves its active event and remaining switch lock.
 
 ## Requesting a change
 
-Anyone can request an event with `!event <name>`. A valid request uses a **shared one-hour cooldown**, rather than one cooldown per viewer. If another governance ballot is running, the request waits in the queue.
+Once the active event has run for an hour, anyone can request a different event with `!event <name>`. A valid request uses a **shared one-hour cooldown**, rather than one cooldown per viewer. If another governance ballot is running, the request waits in the queue.
 
-Vote `!vote yes` or `!vote no` during the event ballot; its two-minute timer starts after the first vote. A strict majority of cast votes must say yes. A tie, no majority, or no votes leaves the current event unchanged. An accepted event replaces the previous community event. Voted events, including Fortify, stay active until replaced; only the initial starter Fortify expires at town age one hour.
+Vote `!vote yes` or `!vote no` during the event ballot; its two-minute timer starts after the first vote. A strict majority of cast votes must say yes. A tie, no majority, or no votes leaves the current event unchanged. An accepted event replaces the previous community event. When a vote passes, the new event starts its own one-hour switch lock. The clock starts at activation, not at the earlier request or first vote.
 
 | Command | Effect |
 | --- | --- |

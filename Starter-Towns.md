@@ -20,6 +20,6 @@ The chosen town name determines its world, so a different town name can give the
 
 ## Custom layouts
 
-The host can load, edit and save layouts in **Stream Town Tools → Starter Towns**. The editor uses the same base placement units and current building footprints as the game. Saved layouts are read when choosing and creating a new town, so they can be updated without rebuilding the game.
+The host can load, edit and save layouts in **Stream Town Tools → Starter Towns**. The editor uses the same base placement units and current building footprints as the game. The plan faces the same direction as the town camera, including walls and gates. A preview shows the full area needed to place a building; after placement it shrinks to the area that blocks later construction. Green previews fit, while red previews are blocked. Coordinate and rotation edits follow the same rules. Saved layouts are read when choosing and creating a new town, so they can be updated without rebuilding the game.
 
-Every new town still receives the first-hour [Fortify event](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Community-Events), whichever layout it uses.
+Every new town starts with the [Fortify event](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Community-Events), whichever layout it uses.

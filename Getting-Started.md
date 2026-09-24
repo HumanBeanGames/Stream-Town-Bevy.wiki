@@ -41,7 +41,7 @@ Join first, and choose carefully: you get one vote in each ballot. Winning a res
 
 `!health` shows your health, `!experience` shows your current profession's progress, and `!townstats` shows town information and resources. `!population` shows which jobs players and NPC recruits are doing.
 
-A new town has **Fortify** for its first hour: the Town Hall shoots arrows while the town gets established. Use that time to build an economy and lasting defences. Monsters still arrive during Fortify.
+A new town starts with **Fortify**: the Town Hall shoots arrows while the town gets established. It stays active until a vote replaces it. Every event locks switches for an hour after it starts. Build an economy and lasting defences; monsters still arrive during Fortify.
 
 ## Where to go next
 
