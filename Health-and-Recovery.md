@@ -50,7 +50,7 @@ The displayed Defence statistic currently does **not** reduce incoming attack da
 | --- | ---: | --- |
 | `!revive` to revive yourself | 400 | Every profession level is halved, rounded down with a minimum of 1; its XP resets to zero |
 | A Priest or Paladin uses `!revive <player>` | 200 | Every profession level is halved, rounded down with a minimum of 1; its XP resets to zero |
-| Unattended automatic respawn after 10 minutes | No command required | Every profession level is halved, rounded down with a minimum of 1; its XP resets to zero |
+| Unattended automatic respawn after 10 minutes | 0 | Every profession level is halved, rounded down with a minimum of 1; its XP resets to zero |
 
 All three methods apply the same level penalty and restore you to full health at the resulting maximum. For example, level 9 becomes 4, level 2 becomes 1, and level 1 stays 1. This reduces the health contributions from the affected professions. Paid revival skips the automatic respawn wait and requires enough shared Food; a failed attempt does not spend Food or reduce levels.
 
