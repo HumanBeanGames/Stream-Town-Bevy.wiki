@@ -1,0 +1,32 @@
+# Tender
+
+Replenishes berry bushes using a completed Greenhouse. Gatherers then collect their Food.
+
+[All roles](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Roles) · [Workplaces](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Roles-and-Work) · [Health and recovery](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Health-and-Recovery)
+
+Choose with `!role tender` when the town has capacity; use `!roles` to check. Inspect your saved progress with `!level tender`.
+
+## Capacity and workplaces
+
+The town has **0 base slots** for this profession before completed buildings contribute.
+
+- [Greenhouse](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Greenhouse) adds 3 slots at level 1 and 1 for each further building level.
+
+Compatible stations: [Greenhouse](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Greenhouse). Use `!station` to choose among the completed options in your town.
+
+A matching replenishment station must be completed before this profession can perform its work. Community events can change its work rate.
+
+## Profession-level scaling
+
+These values are before research, station and event bonuses. “Per further level” means each profession level after 1, not each building level. Whole-number output is rounded down after its accumulated fractional growth.
+
+| Statistic | Level 1 | Per further level |
+| --- | ---: | ---: |
+| Maximum health | 100 | +0.5% of base health |
+| Action output | 1 | +0.25 |
+| Action interval | 1 seconds | −0 seconds; minimum 0.1 seconds |
+| Natural regeneration | 0 HP/second | +0 HP/second |
+
+Action output means the resource quantity, construction work, damage or healing appropriate to this profession. Replenishing professions also need valid sites and follow their work cycles; output is not a guarantee of immediate new deposits every second.
+
+At profession level 100, maximum health is **149** before any effective role-specific bonus. Player profession levels can reach 1,000; ordinary recruits stay at 1. Changing professions preserves the saved levels of other jobs.

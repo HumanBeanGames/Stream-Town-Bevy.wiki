@@ -1,0 +1,29 @@
+# Ruler
+
+The elected leader, with town-management permissions and combat ability. You must win an election; !role ruler does not appoint you.
+
+[All roles](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Roles) · [Workplaces](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Roles-and-Work) · [Health and recovery](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Health-and-Recovery)
+
+Inspect your saved progress with `!level ruler`.
+
+## Capacity and workplaces
+
+There is one elected Ruler. See [Rulership and Voting](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Rulership-and-Voting).
+
+
+Compatible stations: [Guardhouse](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Guardhouse), [Tower](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Tower), [Town Hall](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Town-Hall). Use `!station` to choose among the completed options in your town.
+
+## Profession-level scaling
+
+These values are before research, station and event bonuses. “Per further level” means each profession level after 1, not each building level. Whole-number output is rounded down after its accumulated fractional growth.
+
+| Statistic | Level 1 | Per further level |
+| --- | ---: | ---: |
+| Maximum health | 100 | +0.5% of base health |
+| Action output | 7 | +0.75 |
+| Action interval | 1 seconds | −0.005 seconds; minimum 0.1 seconds |
+| Natural regeneration | 0 HP/second | +0 HP/second |
+
+Action output means the resource quantity, construction work, damage or healing appropriate to this profession. Replenishing professions also need valid sites and follow their work cycles; output is not a guarantee of immediate new deposits every second.
+
+At profession level 100, maximum health is **149** before any effective role-specific bonus. Player profession levels can reach 1,000; ordinary recruits stay at 1. Changing professions preserves the saved levels of other jobs.
