@@ -4,9 +4,9 @@ Buildings use the town's shared resources. Start with `!buildings` for unlocked 
 
 ## Place one building
 
-1. Type `!build House` to create a preview.
+1. Type `!build House` to create a preview. Your first preview starts at the centre of the current camera view; after a successful build, previews start at your last placement.
 2. Move it with `!up`, `!down`, `!left`, `!right`, or `!move right 2`.
-3. Use `!rotate` for a quarter turn and `!center` to return toward the town centre.
+3. Use `!rotate` for a quarter turn and `!center` to move the preview to the centre of the current camera view.
 4. Type `!confirm` to pay and place a valid construction site, or `!cancel` to abandon it.
 
 Placement movement uses **one base unit per step**. Each building has its own footprint; larger buildings need more space. The preview shows whether the entire footprint fits. Rotation keeps the same placement anchor. An idle preview expires after 60 seconds.

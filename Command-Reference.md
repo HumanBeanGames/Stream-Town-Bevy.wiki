@@ -98,7 +98,7 @@ Appearance indices start at 1; the available range depends on the authored model
 |---|---|
 | `!buildings` | List unlocked building types using their exact no-space PascalCase command names. |
 | `!cost <BuildingName>` | Show the current construction cost and technology-limited maximum level. Alias: `!buildcost`. Example: `!cost OreStorage`. |
-| `!build <BuildingName>` | Start a placement preview. The preview times out after 60 seconds without another placement command. |
+| `!build <BuildingName>` | Start a preview at your last successful placement, or the screen centre before your first build. The preview times out after 60 seconds without another placement command. |
 | `!build thickpath` | Place ordinary paths three fine cells wide. Diagonal steps fill their two inner bridge cells; only the routed centreline must be valid, while blocked flank/bridge sections are skipped independently. Existing paths may be crossed and are not rebuilt. |
 
 ### Placing ordinary buildings

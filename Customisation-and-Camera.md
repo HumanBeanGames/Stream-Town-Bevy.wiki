@@ -34,7 +34,7 @@ outposts with at least two buildings, excluding walls and gates, also get a turn
 automatic direction. The camera moves smoothly between frames. Views update as buildings
 are added or removed, and manual camera commands still take priority.
 
-After 30 seconds without an acknowledged ordinary command, the camera can enter automatic direction. Votes do not interrupt it. Damage can direct attention to a threatened citizen or building. Ordinary commands can return the camera home, so the view may change when somebody else interacts.
+After 30 seconds without an acknowledged ordinary command, the camera can enter automatic direction. Votes do not interrupt it. Damage can direct attention to a threatened citizen or building. Ordinary commands can return the camera home, so the view may change when somebody else interacts. Starting a building preview keeps the current view in place, and automatic direction pauses while anyone is placing a building.
 
 The host can enable town timelapses in Settings. The default interval is one hour; Dynamic mode brings the next capture forward by ten minutes for each validly confirmed build.
 
