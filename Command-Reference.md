@@ -186,7 +186,7 @@ multiple-of-ten role level.
 |---|---|
 | `!ping` | Briefly mark your citizen in the world. |
 | `!cam <direction> [amount]` | Ruler/operator: smoothly move the broadcast camera with `up`, `down`, `left`, `right`, `in`, or `out`. Left/right use finer steps than up/down; multiple direction/amount pairs are accepted. |
-| `!cam home` / `!resetcam` | Ruler/operator: return to the authored town composition and base zoom. |
+| `!cam home` / `!resetcam` | Ruler/operator: return to a view fitted around the Town Hall's building island. |
 | `!follow <username>` / `!follow me` | During an automatic-camera shot, follow one living player citizen without leaving automatic mode. |
 | `!focus <BuildingName> <BID>` | During automatic direction or while you are placing a building, focus that building for 15 seconds. Successful placement commands refresh the focus timer. |
 
@@ -194,7 +194,10 @@ After 30 seconds without any acknowledged command, the broadcast camera can ente
 director. Votes do not interrupt it. Damage switches the director to the damaged citizen or
 building closest to the TownHall for 15 seconds, with a five-second redirect cooldown that prevents
 simultaneous fights from making the camera strobe between targets. Any other ordinary command during
-an automatic shot returns it home and restarts that timer.
+an automatic shot returns it home and restarts that timer. The town view adjusts its center and zoom to the
+buildings in the main settlement. Nearby buildings form islands; outposts with at least
+two buildings (excluding walls and gates) get separate views during the automatic
+rotation. Roads and streetlights do not join distant settlements into one frame.
 
 ## Town planning and diagnostics
 

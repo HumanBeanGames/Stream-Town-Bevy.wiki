@@ -23,6 +23,17 @@ The Ruler or an operator can direct the shared broadcast camera with `!cam up`, 
 
 ## Automatic camera and timelapse
 
+The town view adjusts to the buildings rather than staying centered on the Town Hall.
+A small settlement gets a closer view; a larger one gets enough room to fit, including
+roofs and some surrounding ground. Growing to one side moves the center with the town.
+`!cam home` returns to the main settlement's current frame.
+
+Buildings whose edges are within 12 fine units form connected **islands**. Roads and
+streetlights do not connect islands. The Town Hall's island is the main view; separate
+outposts with at least two buildings, excluding walls and gates, also get a turn during
+automatic direction. The camera moves smoothly between frames. Views update as buildings
+are added or removed, and manual camera commands still take priority.
+
 After 30 seconds without an acknowledged ordinary command, the camera can enter automatic direction. Votes do not interrupt it. Damage can direct attention to a threatened citizen or building. Ordinary commands can return the camera home, so the view may change when somebody else interacts.
 
 The host can enable town timelapses in Settings. The default interval is one hour; Dynamic mode brings the next capture forward by ten minutes for each validly confirmed build.
