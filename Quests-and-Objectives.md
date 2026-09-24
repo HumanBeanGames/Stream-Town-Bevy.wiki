@@ -4,7 +4,7 @@ The winner of a research ballot usually gives the whole town a set of objectives
 
 | Objective | What advances it |
 | --- | --- |
-| Gather / Collect Food, Wood or Ore | Fresh resources citizens gather and deliver, including fresh overflow sold during Market |
+| Gather / Collect Food, Wood or Ore | Fresh resources citizens gather and deliver, including fresh overflow sold during MarketDay |
 | Collect Gold | Credited monster-kill rewards and passive Gold income; trade proceeds are excluded |
 | Build a named type | Completing a new building of that type |
 | Build any | Completing new buildings of any matching type |

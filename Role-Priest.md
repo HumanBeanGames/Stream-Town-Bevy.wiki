@@ -1,6 +1,6 @@
 # Priest
 
-Heals injured citizens and can revive another player with !revive <player> for 200 shared Food.
+Heals injured citizens and can revive another player with !revive <player> for 200 shared Food, halving every profession level of the revived citizen and resetting their XP.
 
 [All roles](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Roles) · [Workplaces](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Roles-and-Work) · [Health and recovery](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Health-and-Recovery)
 
@@ -23,7 +23,8 @@ These values are before research, station and event bonuses. “Per further leve
 | Health contribution | Shared 100 HP base, counted once | +0.5 HP to shared maximum |
 | Action output | 2 | +0.5 |
 | Action interval | 1 seconds | −0.005 seconds; minimum 0.1 seconds |
-| Natural regeneration | 0 HP/second | +0 HP/second |
+| Passive regeneration | 0.1% of maximum HP/second | Scales with shared maximum health |
+| Profession regeneration bonus | 0 HP/second | +0 HP/second |
 
 Action output means the resource quantity, construction work, damage or healing appropriate to this profession. Replenishing professions also need valid sites and follow their work cycles; output is not a guarantee of immediate new deposits every second.
 

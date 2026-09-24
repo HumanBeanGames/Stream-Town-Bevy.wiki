@@ -1,6 +1,6 @@
 # Marketplace
 
-Generates passive Gold without assigning a worker. It is separate from the Market community event.
+Generates passive Gold without assigning a worker. It is separate from the MarketDay community event.
 
 [All buildings](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Buildings) · [Placement](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-and-Placement) · [Cost and level rules](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Levels-and-Costs)
 

@@ -21,6 +21,7 @@ These values are before research, station and event bonuses. “Per further leve
 | Statistic | Level 1 | Per further level |
 | --- | ---: | ---: |
 | Health contribution | Shared 100 HP base, counted once | +0.5 HP to shared maximum |
-| Natural regeneration | 0 HP/second | +0 HP/second |
+| Passive regeneration | 0.1% of maximum HP/second | Scales with shared maximum health |
+| Profession regeneration bonus | 0 HP/second | +0 HP/second |
 
 At profession level 100, this profession contributes **49.5 HP** to your maximum, added to the shared 100 HP base and the contributions from every other profession. Fractions are rounded down after adding all contributions; changing jobs keeps these gains. Player profession levels can reach 1,000; ordinary recruits stay at 1. Changing professions preserves the saved levels of other jobs.

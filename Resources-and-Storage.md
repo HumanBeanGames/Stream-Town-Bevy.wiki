@@ -6,7 +6,7 @@ The whole town shares its Food, Wood, Ore and Gold. `!townstats` shows the stock
 | --- | --- | --- |
 | Wood | Loggers cutting trees | Buildings, upgrades and trade |
 | Ore | Miners working deposits | Buildings, upgrades and trade |
-| Food | Gatherers, Fishers and Farmers | Buildings, upgrades, natural regeneration and paid revival |
+| Food | Gatherers, Fishers and Farmers | Buildings, upgrades, profession regeneration bonuses and paid revival |
 | Gold | Credited citizen kills, Marketplaces and trade | Buildings, upgrades and purchases |
 
 **Stone is an alias for Ore.** For example, `!info stone` checks Ore and `!buy 10 stone` buys Ore. There is no separate Stone stockpile.
@@ -31,4 +31,4 @@ Trees, Ore and bushes can run out locally. Foresters, Prospectors and Tenders re
 
 Marketplaces generate passive Gold: **0.5 Gold per second per building level**. This is independent of citizens carrying resources. Passive Food, Wood or Ore does not count as citizen collection for research quests.
 
-The **Market** community event keeps gathering useful at full storage by selling gathered overflow at a reduced rate. See [Trading](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Trading) and [Quests and Objectives](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Quests-and-Objectives).
+The **MarketDay** community event keeps gathering useful at full storage by selling gathered overflow at a reduced rate. See [Trading](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Trading) and [Quests and Objectives](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Quests-and-Objectives).

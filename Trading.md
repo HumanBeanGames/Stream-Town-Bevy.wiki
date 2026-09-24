@@ -25,8 +25,8 @@ Example: a Sell Wood quest is at 40/100. Buying 60 Wood changes it to **−20/10
 
 Purchases during a technology ballot are also tracked. If a selling quest wins, it starts with the corresponding purchase debt. Spending Gold on purchases also increases the target of an active Gold collection quest; spending during the ballot follows the Gold quest if it wins.
 
-## Market event
+## MarketDay event
 
-The **Market** community event automatically sells gathered overflow at **25% of normal sale value**. It is a discounted outlet for fresh production, separate from the Marketplace building's passive Gold income. The fresh resources still count as gathered, and the sold overflow counts as sold; the sale's Gold does not count as collected Gold.
+The **MarketDay** community event automatically sells gathered overflow at **25% of normal sale value**. It is a discounted outlet for fresh production, separate from the Marketplace building's passive Gold income. The fresh resources still count as gathered, and the sold overflow counts as sold; the sale's Gold does not count as collected Gold.
 
 See [Resources and Storage](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Resources-and-Storage) and [Community Events](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Community-Events).

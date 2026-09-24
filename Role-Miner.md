@@ -24,7 +24,8 @@ These values are before research, station and event bonuses. “Per further leve
 | Action output | 1 | +0.5 |
 | Action interval | 1 seconds | −0.005 seconds; minimum 0.1 seconds |
 | Carry capacity | 10 | +2 |
-| Natural regeneration | 0 HP/second | +0 HP/second |
+| Passive regeneration | 0.1% of maximum HP/second | Scales with shared maximum health |
+| Profession regeneration bonus | 0 HP/second | +0 HP/second |
 
 Action output means the resource quantity, construction work, damage or healing appropriate to this profession. Replenishing professions also need valid sites and follow their work cycles; output is not a guarantee of immediate new deposits every second.
 

@@ -36,19 +36,23 @@ Changing professions keeps all health earned from levels. When your maximum incr
 
 ## Healing and retreat
 
-Citizens retreat toward the Town Hall below **25% health** and remain in recovery until fully healed. Priests and Paladins provide healing. Builder, Defender and Necromancer gain **0.001 health per second per profession level after level 1** from natural regeneration; at level 100 this is 0.099 health per second. Other current professions have no natural regeneration growth.
+Citizens retreat toward the Town Hall below **25% health** and remain in recovery until fully healed. Priests and Paladins provide healing.
 
-Natural regeneration uses town Food. Empty Food stock can prevent recovery. It is slow at low levels, so dedicated healers matter. The displayed Defence statistic currently does **not** reduce incoming attack damage; plan around actual health and healing.
+Every living citizen, including NPC recruits and Guardhouse defenders, passively regenerates **0.1% of their maximum health per second**, without spending Food. At 100 maximum HP this is 0.1 HP/second (1 HP every 10 seconds); at 1,000 maximum HP it is 1 HP/second. Fractional healing accumulates between updates. Regeneration stops at full health and cannot revive a dead citizen.
+
+Profession bonuses add to this passive healing. Builder, Defender and Necromancer gain **0.001 health per second per profession level after level 1** as a profession regeneration bonus; at level 100 this adds 0.099 HP/second. These additional bonuses use town Food, so empty Food stock can prevent the bonus healing, but never the universal passive healing. Other current professions have no regeneration growth from their own levels.
+
+The displayed Defence statistic currently does **not** reduce incoming attack damage; plan around actual health and healing.
 
 ## Death and revival
 
 | Recovery option | Food from the town | Profession progress |
 | --- | ---: | --- |
-| `!revive` to revive yourself | 400 | Preserved |
-| A Priest or Paladin uses `!revive <player>` | 200 | Preserved |
+| `!revive` to revive yourself | 400 | Every profession level is halved, rounded down with a minimum of 1; its XP resets to zero |
+| A Priest or Paladin uses `!revive <player>` | 200 | Every profession level is halved, rounded down with a minimum of 1; its XP resets to zero |
 | Unattended automatic respawn after 10 minutes | No command required | Every profession level is halved, rounded down with a minimum of 1; its XP resets to zero |
 
-Paid revival requires enough shared Food and restores the citizen to full health. Seek revival before the automatic respawn if you want to preserve your levels. Automatic respawn reduces the health contributions from all affected professions along with their levels.
+All three methods apply the same level penalty and restore you to full health at the resulting maximum. For example, level 9 becomes 4, level 2 becomes 1, and level 1 stays 1. This reduces the health contributions from the affected professions. Paid revival skips the automatic respawn wait and requires enough shared Food; a failed attempt does not spend Food or reduce levels.
 
 Guardhouse defenders have **half** the maximum health an ordinary Defender would have with the same profession history. [NPC recruits](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/NPC-Recruits) stay at profession level 1.
 

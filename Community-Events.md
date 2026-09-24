@@ -2,9 +2,9 @@
 
 One community event can be active at a time. These events change the town's balance and are chosen through public votes after the first hour.
 
-## Fortify: the first hour
+## Fortify: starter protection and later votes
 
-A new town starts with **Fortify** for **60 minutes of active town simulation**. During it, the Town Hall shoots arrows with **3 base damage**. A current level 1 Tower shoots for 2 base damage, so the Town Hall's base arrow is 1.5 times a current Tower's. Fortify expires automatically and cannot be requested again.
+A new town starts with **Fortify** for **60 minutes of active town simulation**. During it, the Town Hall shoots arrows with **3 base damage**. A current level 1 Tower shoots for 2 base damage, so the Town Hall's base arrow is 1.5 times a current Tower's. This starter protection expires automatically. After the first hour, anyone can request `!event fortify` to vote the protection back on.
 
 Public event requests and queued special encounters are locked for this first hour. Ordinary night waves continue. Loading a town preserves its elapsed time; it does not grant another full hour of protection.
 
@@ -12,10 +12,11 @@ Public event requests and queued special encounters are locked for this first ho
 
 Anyone can request an event with `!event <name>`. A valid request uses a **shared one-hour cooldown**, rather than one cooldown per viewer. If another governance ballot is running, the request waits in the queue.
 
-Vote `!vote yes` or `!vote no` during the event ballot; its two-minute timer starts after the first vote. A strict majority of cast votes must say yes. A tie, no majority, or no votes leaves the current event unchanged. An accepted event replaces the previous community event; the ordinary voted events do not have Fortify's automatic one-hour expiry.
+Vote `!vote yes` or `!vote no` during the event ballot; its two-minute timer starts after the first vote. A strict majority of cast votes must say yes. A tie, no majority, or no votes leaves the current event unchanged. An accepted event replaces the previous community event. Voted events, including Fortify, stay active until replaced; only the initial starter Fortify expires at town age one hour.
 
 | Command | Effect |
 | --- | --- |
+| `!event fortify` | The Town Hall fires arrows while Fortify is active |
 | `!event prospecting` | Prospectors work at 3× speed; Foresters and Tenders at half speed |
 | `!event reforestation` | Foresters work at 3× speed; Prospectors and Tenders at half speed |
 | `!event agricultural` | Tenders work at 3× speed; Prospectors and Foresters at half speed |
@@ -23,7 +24,9 @@ Vote `!vote yes` or `!vote no` during the event ballot; its two-minute timer sta
 | `!event awakening` | 20% more experience |
 | `!event economic` | Gathering runs at 1.1× action rate |
 | `!event invasion` | 50% larger monster waves, rounded up; double Gold per credited monster kill |
-| `!event market` | Gathered overflow is automatically sold at 25% of the normal sale value |
+| `!event marketday` | Gathered overflow is automatically sold at 25% of the normal sale value |
+
+MarketDay also accepts the older `!event market` command.
 
 Use the replenishment events when a particular resource is running out, Awakening for training, and Pacify when survival matters more than monster income. Invasion increases danger as well as rewards. Economic improves the gathering action; it does not speed up every part of a worker's journey.
 

@@ -60,7 +60,7 @@ live. Chat can connect earlier; commands received while paused wait to execute.
 | `!target` | List compatible work-target numbers. |
 | `!target <id>` | Prefer one compatible work target. |
 | `!stuck` | Return your citizen to a reachable cell. |
-| `!revive [player]` | Revive yourself, or another player if your role supports revival. |
+| `!revive [player]` | Revive yourself for 400 Food, or another player as a Priest or Paladin for 200 Food. Both halve all profession levels (rounded down, minimum 1) and reset their XP, as does automatic respawn. |
 
 Foresters plant trees, Prospectors survey a 5–20-cell spiral around their hut and can discover ore
 clusters, and Tenders plant berry bushes in open fields. These workers require their matching
@@ -214,7 +214,7 @@ that view. Both modes are visual only: they do not modify navigation, placement,
 | Command | Purpose |
 |---|---|
 | `!vote <option>` | Vote in a technology ballot by number (`!vote 1`, `!vote 2`, or `!vote 3`), in a ruler ballot by player name, or in an event/keep-ruler ballot with `!vote yes` or `!vote no`. |
-| `!event <event type>` | Request a public vote to switch the active community event. Valid types are `prospecting`, `reforestation`, `agricultural`, `pacify`, `awakening`, `economic`, `invasion`, and `market`. Requests unlock after the first hour and share a one-hour global cooldown. |
+| `!event <event type>` | Request a public vote to switch the active community event. Valid types are `fortify`, `prospecting`, `reforestation`, `agricultural`, `pacify`, `awakening`, `economic`, `invasion`, and `marketday`. Requests unlock after the first hour and share a one-hour global cooldown. |
 | `!rulervote` | Broadcaster or moderator: start a ruler vote. Being Ruler alone does not grant this command. |
 | `!resign` | Resign as ruler. |
 
@@ -225,6 +225,7 @@ The accepted event requests and their effects are:
 
 | Request | Effect when the vote passes |
 |---|---|
+| `!event fortify` | The Town Hall fires arrows while Fortify is active. |
 | `!event prospecting` | Prospectors work at 3x speed; Foresters and Tenders work at 0.5x speed. |
 | `!event reforestation` | Foresters work at 3x speed; Prospectors and Tenders work at 0.5x speed. |
 | `!event agricultural` | Tenders work at 3x speed; Prospectors and Foresters work at 0.5x speed. |
@@ -232,9 +233,9 @@ The accepted event requests and their effects are:
 | `!event awakening` | Increase all experience gains by 20%. |
 | `!event economic` | Make all gathering actions 10% faster. |
 | `!event invasion` | Increase monster-wave size by 50% and double gold from monster kills. |
-| `!event market` | Automatically sell gathered overflow for 25% of normal sale value. |
+| `!event marketday` | Automatically sell gathered overflow for 25% of normal sale value. |
 
-New towns start with **Fortify** for 60 minutes of active town simulation time. The Town Hall fires arrows dealing 3 base damage (a current level 1 Tower arrow deals 2). Fortify expires automatically, survives save/load with its remaining time, and cannot be requested again. Event commands and queued encounters stay locked during this first hour; ordinary monster waves continue.
+New towns start with **Fortify** for 60 minutes of active town simulation time. The Town Hall fires arrows dealing 3 base damage (a current level 1 Tower arrow deals 2). Starter Fortify expires automatically and preserves its remaining time across saves. After the first hour, `!event fortify` can vote it back on; voted Fortify stays active until replaced. Event commands and queued encounters stay locked during this first hour; ordinary monster waves continue.
 
 Only one community event is active at a time. A request waits in the reusable vote queue when a
 ruler election is already in progress, then uses the same two-minute ballot panel. A strict
@@ -258,7 +259,7 @@ deterministically from the town seed. The UI labels the first two choices `Speci
 `Fundamental!`.
 
 Food, Wood, and Ore collection objectives count only resources actually gathered and delivered by
-citizens; bought or passive stock does not count. Trades never provide collection progress, including gold from manual sales or Market auto-sales. Purchases subtract their actual received amount from matching Sell objectives and Sell Resources objectives, even below zero. Purchases made during a technology ballot become debt if a sell objective wins. Negative progress survives saves; reselling purchased stock only pays off the debt. Gold spent on resource purchases while a Gold
+citizens; bought or passive stock does not count. Trades never provide collection progress, including gold from manual sales or MarketDay auto-sales. Purchases subtract their actual received amount from matching Sell objectives and Sell Resources objectives, even below zero. Purchases made during a technology ballot become debt if a sell objective wins. Negative progress survives saves; reselling purchased stock only pays off the debt. Gold spent on resource purchases while a Gold
 collection objective is active increases its target by the same amount. The same adjustment is
 tracked while a three-choice ballot is visible and follows the Gold option only if it wins.
 

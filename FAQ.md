@@ -34,7 +34,7 @@ A citizen must receive the kill credit. Tower and Fortify arrows protect the tow
 
 ## Will changing professions erase my progress?
 
-No. Each profession has its own saved progress. However, an unattended automatic death respawn halves levels in every profession and clears their XP; paid revival preserves them.
+No. Each profession has its own saved progress. Death recovery is different: automatic respawn, self-revival and revival by a Priest or Paladin all halve every profession's level (rounded down, minimum 1) and clear its XP.
 
 ## How do I find a building number?
 
