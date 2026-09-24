@@ -30,6 +30,7 @@ The placement footprint includes required clearance; it is not a promise that ev
 - Assigned-worker XP: **+5% per level after 1** while this station is completed.
 - Town kill-XP bonus: **+5% per level after 1**; adds to the bonuses from other completed military buildings.
 - Arrows: **2 base damage**, plus 20% of base damage per further building level, rounded down; **3 seconds between shots** when a target is in range.
+- Arrow range: **17 fine (base) units**, measured as horizontal Euclidean distance from the nearest edge of the rotated pathfinding box.
 - Building-arrow kills do not give Gold or kill-objective progress.
 
 At level 2, maximum health is **180**. A 1 → 2 upgrade has a base price of **250 Food, 400 Gold, 250 Ore, 250 Wood** before discounts. This upgrade is only available if a level 2 cap has been researched.

@@ -24,6 +24,8 @@ Walls block movement; Gates provide controlled crossings for citizens. Towers au
 
 During **Fortify**, the Town Hall uses the same firing interval with **3 base damage** and 20% of base damage added per further Town Hall level, rounded down. Guardhouses provide a dedicated Defender instead of firing arrows.
 
+Both Towers and the Fortify Town Hall have **17 fine (base) units of arrow range**. Range is the shortest horizontal Euclidean distance from the enemy's position to the nearest edge of the building's **pathfinding box**. Rotation turns that box with the building. Around corners, the range boundary curves at the same 17-unit distance.
+
 Only a final hit credited to a living citizen awards monster Gold and kill-quest progress. NPC fighters can receive credit; Tower and Town Hall arrows cannot. This makes citizens important even behind strong fixed defences.
 
 Citizen damage and action speed scale with profession level; see [Roles](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Roles). The displayed Defence stat currently does not reduce attack damage. Injured citizens retreat below 25% health; see [Health and Recovery](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Health-and-Recovery).

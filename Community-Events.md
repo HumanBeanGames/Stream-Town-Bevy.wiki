@@ -4,7 +4,7 @@ One community event can be active at a time. Every event stays active until a pu
 
 ## Fortify: starter protection and later votes
 
-During **Fortify**, the Town Hall shoots arrows with **3 base damage**. A current level 1 Tower shoots for 2 base damage, so the Town Hall's base arrow is 1.5 times a current Tower's. Fortify has no automatic expiry. Request `!event fortify` to vote it back on after another event has replaced it.
+During **Fortify**, the Town Hall shoots arrows with **3 base damage** and **17 fine (base) units of range**, measured from the nearest edge of its rotated pathfinding box using horizontal Euclidean distance. A current level 1 Tower shoots for 2 base damage, so the Town Hall's base arrow is 1.5 times a current Tower's. Fortify has no automatic expiry. Request `!event fortify` to vote it back on after another event has replaced it.
 
 Ordinary night waves continue during Fortify. Special encounters are separately locked for a new town's first hour. Loading a town preserves its active event and remaining switch lock.
 

@@ -28,6 +28,7 @@ The placement footprint includes required clearance; it is not a promise that ev
 
 - Assigned-worker XP: **+5% per level after 1** while this station is completed.
 - Arrows: **3 base damage**, plus 20% of base damage per further building level, rounded down; **3 seconds between shots** when a target is in range.
+- Arrow range: **17 fine (base) units**, measured as horizontal Euclidean distance from the nearest edge of the rotated pathfinding box.
 - Building-arrow kills do not give Gold or kill-objective progress. Town Hall arrows are active only during Fortify.
 
 At level 2, maximum health is **300**. A 1 → 2 upgrade has a base price of **125 Food, 125 Gold, 125 Ore, 125 Wood** before discounts. This upgrade is only available if a level 2 cap has been researched.
