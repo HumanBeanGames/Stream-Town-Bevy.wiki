@@ -47,7 +47,7 @@ live. Chat can connect earlier; commands received while paused wait to execute.
 | `!role` | Show your current role. |
 | `!role <role>` | Change to an available role with an open role slot. |
 | `!roles` | List currently available roles. Nursery, ProspectorHut, and Greenhouse add Forester, Prospector, and Tender slots. |
-| `!health` | Show your health. |
+| `!health` | Show current and maximum health; maximum health includes gains from all profession levels. |
 | `!experience` / `!exp` / `!level` | Show your current role level and experience. |
 | `!level <role>` | Show your saved level and experience for a particular profession. |
 

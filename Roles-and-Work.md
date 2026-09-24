@@ -1,6 +1,6 @@
 # Roles and work
 
-A profession determines your citizen's tasks and current statistics. `!roles` lists available professions with open spaces. Use `!role <name>` to change jobs and `!role` to inspect your current one.
+A profession determines your citizen's tasks and most current statistics. Maximum health combines health earned in **all professions**, so changing jobs keeps those contributions. `!roles` lists available professions with open spaces. Use `!role <name>` to change jobs and `!role` to inspect your current one.
 
 ## Choosing a profession
 

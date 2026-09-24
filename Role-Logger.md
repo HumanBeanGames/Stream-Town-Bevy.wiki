@@ -20,7 +20,7 @@ These values are before research, station and event bonuses. “Per further leve
 
 | Statistic | Level 1 | Per further level |
 | --- | ---: | ---: |
-| Maximum health | 100 | +0.5% of base health |
+| Health contribution | Shared 100 HP base, counted once | +0.5 HP to shared maximum |
 | Action output | 1 | +0.5 |
 | Action interval | 1 seconds | −0.005 seconds; minimum 0.1 seconds |
 | Carry capacity | 10 | +2 |
@@ -28,7 +28,7 @@ These values are before research, station and event bonuses. “Per further leve
 
 Action output means the resource quantity, construction work, damage or healing appropriate to this profession. Replenishing professions also need valid sites and follow their work cycles; output is not a guarantee of immediate new deposits every second.
 
-At profession level 100, maximum health is **149** before any effective role-specific bonus. Player profession levels can reach 1,000; ordinary recruits stay at 1. Changing professions preserves the saved levels of other jobs.
+At profession level 100, this profession contributes **49.5 HP** to your maximum, added to the shared 100 HP base and the contributions from every other profession. Fractions are rounded down after adding all contributions; changing jobs keeps these gains. Player profession levels can reach 1,000; ordinary recruits stay at 1. Changing professions preserves the saved levels of other jobs.
 
 ## Research
 

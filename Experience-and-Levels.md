@@ -24,6 +24,8 @@ The chat milestone announcement is every **10 levels**, rather than every level 
 
 ## What a level improves
 
+Every profession contributes to your shared maximum health: one base amount plus health earned from all non-military and military levels. These health gains remain when you change jobs. Other profession statistics use that job's own level.
+
 Growth varies by profession. Common gathering professions gain action output, carrying capacity and action speed. Combat professions gain damage and health; some professions also gain regeneration. Whole-number statistics round down, so an upgrade may accumulate fractional growth before a visible point appears.
 
 For example, a Logger starts with output 1, carry capacity 10 and a 1-second action. Each additional level adds 0.5 output (rounded down), 2 carry capacity and reduces the action interval by 5 milliseconds, before bonuses. Action intervals cannot fall below **0.1 seconds**. Travel and deposit time still limit actual output.

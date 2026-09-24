@@ -21,6 +21,6 @@ Recruits stay at **profession level 1** and do not retain profession XP. They sh
 
 A completed Guardhouse provides one free, permanent Defender tied to that building. It does not consume recruit capacity or a normal Defender slot, and is omitted from the recruit-management count and wave-size scaling. It prioritises enemies near its own Guardhouse. The building itself does not shoot arrows.
 
-The guard has half the maximum health of an ordinary Defender at the same profession level. If the Guardhouse is removed or destroyed, its dedicated defender is removed too. Guardhouse deaths have a separate announcement category, off by default; the broader NPC-death filter must also be enabled to announce them.
+The guard has half the maximum health of an ordinary Defender with the same profession history. If the Guardhouse is removed or destroyed, its dedicated defender is removed too. Guardhouse deaths have a separate announcement category, off by default; the broader NPC-death filter must also be enabled to announce them.
 
 See [Guardhouse](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Guardhouse), [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House), and [Chat and Announcements](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Chat-and-Announcements).

@@ -8,9 +8,9 @@ Normal streaming gameplay waits until Twitch confirms the stream is publicly liv
 
 Its supporting buildings may not exist yet, or all role slots may be occupied. Players and ordinary recruits share capacity. `!roles` lists currently available choices. Ruler requires an election.
 
-## Why did my health change when I changed jobs?
+## Does changing jobs remove health earned in other professions?
 
-Health uses the current profession's saved level and growth rate. Combat professions usually gain health faster. See [Health and Recovery](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Health-and-Recovery) for the formula and rounding examples.
+No. Maximum health is the base plus health earned from every profession's saved levels. Combat professions usually contribute health faster, but all contributions remain when you change jobs. See [Health and Recovery](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Health-and-Recovery) for the formula and rounding examples.
 
 ## Why does another building cost more?
 
