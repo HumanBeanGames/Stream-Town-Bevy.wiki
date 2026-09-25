@@ -10,11 +10,11 @@ Follow the prerequisite links to plan your route. An entry marked **Granted at t
 
 Unlock [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace).
 
-**Prerequisites:** [Town Hall level 15 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Town-Hall-and-Ages#town-hall-level-15-cap).
+**Prerequisites:** [Town Hall Level Cap 15](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Town-Hall-and-Ages#town-hall-level-cap-15).
 
 **Quest:** Sell 150,000 Wood (net of purchases); Sell 150,000 Ore (net of purchases); Sell 150,000 Food (net of purchases).
 
-## Marketplace level 2 cap
+## Marketplace Level Cap 2
 
 **Age 2**
 
@@ -24,222 +24,222 @@ Unlock [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Bui
 
 **Quest:** Buy 100,000 resource units.
 
-## Marketplace level 3 cap
+## Marketplace Level Cap 3
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 3.
 
-**Prerequisites:** [Marketplace level 2 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-2-cap).
+**Prerequisites:** [Marketplace Level Cap 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-2).
 
 **Quest:** Buy 150,000 resource units.
 
-## Marketplace level 4 cap
+## Marketplace Discount 1
+
+**Age 2**
+
+[Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) costs reduced by 5%.
+
+**Prerequisites:** [Marketplace Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-3).
+
+**Quest:** Buy 50,000 resource units.
+
+## Marketplace Level Cap 4
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 4.
 
-**Prerequisites:** [Marketplace level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-3-cap).
+**Prerequisites:** [Marketplace Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-3).
 
 **Quest:** Sell 225,000 resource units (net of purchases).
 
-## Marketplace upgrade 1
-
-**Age 2**
-
-[Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) costs reduced by 5%.
-
-**Prerequisites:** [Marketplace level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-3-cap).
-
-**Quest:** Buy 50,000 resource units.
-
-## Marketplace level 5 cap
+## Marketplace Level Cap 5
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 5.
 
-**Prerequisites:** [Marketplace level 4 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-4-cap).
+**Prerequisites:** [Marketplace Level Cap 4](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-4).
 
 **Quest:** Sell 337,500 resource units (net of purchases).
 
-## Marketplace level 6 cap
+## Marketplace Level Cap 6
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 6.
 
-**Prerequisites:** [Marketplace level 5 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-5-cap).
+**Prerequisites:** [Marketplace Level Cap 5](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-5).
 
 **Quest:** Sell 506,250 resource units (net of purchases).
 
-## Marketplace level 7 cap
+## Marketplace Level Cap 7
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 7.
 
-**Prerequisites:** [Marketplace level 6 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-6-cap).
+**Prerequisites:** [Marketplace Level Cap 6](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-6).
 
 **Quest:** Sell 759,375 resource units (net of purchases).
 
-## Marketplace level 8 cap
+## Marketplace Level Cap 8
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 8.
 
-**Prerequisites:** [Marketplace level 7 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-7-cap).
+**Prerequisites:** [Marketplace Level Cap 7](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-7).
 
 **Quest:** Sell 1,139,063 resource units (net of purchases).
 
-## Marketplace level 9 cap
+## Marketplace Discount 2
+
+**Age 2**
+
+[Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) costs reduced by 5%.
+
+**Prerequisites:** [Marketplace Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-8); [Marketplace Discount 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-discount-1).
+
+**Quest:** Sell 325,000 resource units (net of purchases).
+
+## Marketplace Level Cap 9
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 9.
 
-**Prerequisites:** [Marketplace level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-8-cap).
+**Prerequisites:** [Marketplace Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-8).
 
 **Quest:** Sell 1,708,595 resource units (net of purchases).
 
-## Marketplace upgrade 2
-
-**Age 2**
-
-[Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) costs reduced by 5%.
-
-**Prerequisites:** [Marketplace level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-8-cap).
-
-**Quest:** Sell 325,000 resource units (net of purchases).
-
-## Marketplace level 10 cap
+## Marketplace Level Cap 10
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 10.
 
-**Prerequisites:** [Marketplace level 9 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-9-cap).
+**Prerequisites:** [Marketplace Level Cap 9](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-9).
 
 **Quest:** Sell 2,562,893 resource units (net of purchases).
 
-## Marketplace level 11 cap
+## Marketplace Level Cap 11
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 11.
 
-**Prerequisites:** [Marketplace level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-10-cap).
+**Prerequisites:** [Marketplace Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-10).
 
 **Quest:** Buy 3,844,340 resource units.
 
-## Marketplace level 12 cap
+## Marketplace Level Cap 12
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 12.
 
-**Prerequisites:** [Marketplace level 11 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-11-cap).
+**Prerequisites:** [Marketplace Level Cap 11](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-11).
 
 **Quest:** Buy 5,766,510 resource units.
 
-## Marketplace level 13 cap
+## Marketplace Level Cap 13
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 13.
 
-**Prerequisites:** [Marketplace level 12 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-12-cap).
+**Prerequisites:** [Marketplace Level Cap 12](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-12).
 
 **Quest:** Buy 8,649,765 resource units.
 
-## Marketplace level 14 cap
+## Marketplace Discount 3
+
+**Age 2**
+
+[Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) costs reduced by 5%.
+
+**Prerequisites:** [Marketplace Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-13); [Marketplace Discount 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-discount-2).
+
+**Quest:** Buy 250,000 resource units.
+
+## Marketplace Level Cap 14
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 14.
 
-**Prerequisites:** [Marketplace level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-13-cap).
+**Prerequisites:** [Marketplace Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-13).
 
 **Quest:** Buy 12,974,648 resource units.
 
-## Marketplace upgrade 3
-
-**Age 2**
-
-[Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) costs reduced by 5%.
-
-**Prerequisites:** [Marketplace level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-13-cap).
-
-**Quest:** Buy 250,000 resource units.
-
-## Marketplace level 15 cap
+## Marketplace Level Cap 15
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 15.
 
-**Prerequisites:** [Marketplace level 14 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-14-cap).
+**Prerequisites:** [Marketplace Level Cap 14](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-14).
 
 **Quest:** Buy 19,461,972 resource units.
 
-## Marketplace level 16 cap
+## Marketplace Level Cap 16
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 16.
 
-**Prerequisites:** [Marketplace level 15 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-15-cap).
+**Prerequisites:** [Marketplace Level Cap 15](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-15).
 
 **Quest:** Sell 29,192,958 resource units (net of purchases).
 
-## Marketplace level 17 cap
+## Marketplace Level Cap 17
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 17.
 
-**Prerequisites:** [Marketplace level 16 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-16-cap).
+**Prerequisites:** [Marketplace Level Cap 16](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-16).
 
 **Quest:** Sell 43,789,437 resource units (net of purchases).
 
-## Marketplace level 18 cap
+## Marketplace Level Cap 18
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 18.
 
-**Prerequisites:** [Marketplace level 17 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-17-cap).
+**Prerequisites:** [Marketplace Level Cap 17](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-17).
 
 **Quest:** Sell 65,684,156 resource units (net of purchases).
 
-## Marketplace level 19 cap
-
-**Age 2**
-
-[Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 19.
-
-**Prerequisites:** [Marketplace level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-18-cap).
-
-**Quest:** Sell 98,526,234 resource units (net of purchases).
-
-## Marketplace upgrade 4
+## Marketplace Discount 4
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) costs reduced by 5%.
 
-**Prerequisites:** [Marketplace level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-18-cap).
+**Prerequisites:** [Marketplace Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-18); [Marketplace Discount 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-discount-3).
 
 **Quest:** Sell 1,000,000 resource units (net of purchases).
 
-## Marketplace level 20 cap
+## Marketplace Level Cap 19
+
+**Age 2**
+
+[Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 19.
+
+**Prerequisites:** [Marketplace Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-18).
+
+**Quest:** Sell 98,526,234 resource units (net of purchases).
+
+## Marketplace Level Cap 20
 
 **Age 2**
 
 [Marketplace](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Marketplace) maximum level 20.
 
-**Prerequisites:** [Marketplace level 19 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-19-cap).
+**Prerequisites:** [Marketplace Level Cap 19](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Marketplace#marketplace-level-cap-19).
 
 **Quest:** Sell 147,789,351 resource units (net of purchases).

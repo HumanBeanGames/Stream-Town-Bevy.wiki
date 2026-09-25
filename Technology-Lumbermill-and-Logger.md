@@ -10,11 +10,11 @@ Follow the prerequisite links to plan your route. An entry marked **Granted at t
 
 Unlock [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill); Unlock [Streetlight](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Streetlight).
 
-**Prerequisites:** [Unlock Town Hall](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Town-Hall-and-Ages#unlock-town-hall).
+**Prerequisites:** None.
 
 **Quest:** already granted; no objective needs completing in a new town.
 
-## Lumbermill level 2 cap
+## Lumbermill Level Cap 2
 
 **Age 1**
 
@@ -24,302 +24,302 @@ Unlock [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Buil
 
 **Quest:** Collect 1,000 Wood.
 
-## Lumbermill level 3 cap
+## Lumbermill Level Cap 3
 
 **Age 1**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 3.
 
-**Prerequisites:** [Lumbermill level 2 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-2-cap).
+**Prerequisites:** [Lumbermill Level Cap 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-2).
 
 **Quest:** Collect 1,500 Wood.
 
-## Logger upgrade 1
+## Logger Work Speed 1
 
 **Age 1**
 
-[Logger](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Logger) action speed +2%.
+[Logger](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Logger) action time reduced by 2%.
 
-**Prerequisites:** [Lumbermill level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-3-cap).
+**Prerequisites:** [Lumbermill Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-3).
 
 **Quest:** Collect 500 Wood.
 
-## Lumbermill level 4 cap
+## Lumbermill Discount 1
+
+**Age 1**
+
+[Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) costs reduced by 5%.
+
+**Prerequisites:** [Lumbermill Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-3).
+
+**Quest:** Collect 500 Wood.
+
+## Lumbermill Level Cap 4
 
 **Age 1**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 4.
 
-**Prerequisites:** [Lumbermill level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-3-cap).
+**Prerequisites:** [Lumbermill Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-3).
 
 **Quest:** Collect 2,250 Wood.
 
-## Lumbermill upgrade 1
-
-**Age 1**
-
-[Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) costs reduced by 5%.
-
-**Prerequisites:** [Lumbermill level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-3-cap).
-
-**Quest:** Collect 500 Wood.
-
-## Lumbermill level 5 cap
+## Lumbermill Level Cap 5
 
 **Age 1**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 5.
 
-**Prerequisites:** [Lumbermill level 4 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-4-cap).
+**Prerequisites:** [Lumbermill Level Cap 4](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-4).
 
 **Quest:** Collect 3,375 Wood.
 
-## Logger upgrade 2
+## Logger Yield 1
 
 **Age 1**
 
 [Logger](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Logger) action output +5%.
 
-**Prerequisites:** [Lumbermill level 5 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-5-cap).
+**Prerequisites:** [Lumbermill Level Cap 5](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-5).
 
 **Quest:** Collect 750 Wood.
 
-## Lumbermill level 6 cap
+## Lumbermill Level Cap 6
 
 **Age 1**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 6.
 
-**Prerequisites:** [Lumbermill level 5 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-5-cap).
+**Prerequisites:** [Lumbermill Level Cap 5](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-5).
 
 **Quest:** Collect 5,063 Wood.
 
-## Lumbermill level 7 cap
+## Lumbermill Level Cap 7
 
 **Age 1**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 7.
 
-**Prerequisites:** [Lumbermill level 6 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-6-cap).
+**Prerequisites:** [Lumbermill Level Cap 6](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-6).
 
 **Quest:** Collect 7,595 Wood.
 
-## Lumbermill level 8 cap
+## Lumbermill Level Cap 8
 
 **Age 1**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 8.
 
-**Prerequisites:** [Lumbermill level 7 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-7-cap).
+**Prerequisites:** [Lumbermill Level Cap 7](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-7).
 
 **Quest:** Collect 11,393 Wood.
 
-## Logger upgrade 3
+## Logger Movement 1
 
 **Age 1**
 
 [Logger](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Logger) movement speed +2%.
 
-**Prerequisites:** [Lumbermill level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-8-cap).
+**Prerequisites:** [Lumbermill Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-8).
 
 **Quest:** Collect 1,125 Wood.
 
-## Lumbermill level 9 cap
+## Lumbermill Discount 2
+
+**Age 1**
+
+[Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) costs reduced by 5%.
+
+**Prerequisites:** [Lumbermill Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-8); [Lumbermill Discount 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-discount-1).
+
+**Quest:** Collect 5,000 Wood.
+
+## Lumbermill Level Cap 9
 
 **Age 1**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 9.
 
-**Prerequisites:** [Lumbermill level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-8-cap).
+**Prerequisites:** [Lumbermill Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-8).
 
 **Quest:** Collect 17,090 Wood.
 
-## Lumbermill upgrade 2
-
-**Age 1**
-
-[Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) costs reduced by 5%.
-
-**Prerequisites:** [Lumbermill level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-8-cap).
-
-**Quest:** Collect 5,000 Wood.
-
-## Lumbermill level 10 cap
+## Lumbermill Level Cap 10
 
 **Age 1**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 10.
 
-**Prerequisites:** [Lumbermill level 9 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-9-cap).
+**Prerequisites:** [Lumbermill Level Cap 9](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-9).
 
 **Quest:** Collect 25,635 Wood.
 
-## Logger upgrade 4
+## Logger Yield 2
 
 **Age 1**
 
 [Logger](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Logger) action output +5%.
 
-**Prerequisites:** [Lumbermill level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-10-cap).
+**Prerequisites:** [Lumbermill Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-10); [Logger Yield 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#logger-yield-1).
 
 **Quest:** Collect 1,688 Wood.
 
-## Lumbermill level 11 cap
+## Lumbermill Level Cap 11
 
 **Age 2**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 11; [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) can advance its appearance to Age 2 when its required level is reached.
 
-**Prerequisites:** [Lumbermill level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-10-cap).
+**Prerequisites:** [Lumbermill Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-10).
 
 **Quest:** Collect 38,453 Wood.
 
-## Lumbermill level 12 cap
+## Lumbermill Level Cap 12
 
 **Age 2**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 12.
 
-**Prerequisites:** [Lumbermill level 11 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-11-cap).
+**Prerequisites:** [Lumbermill Level Cap 11](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-11).
 
 **Quest:** Collect 57,680 Wood.
 
-## Lumbermill level 13 cap
+## Lumbermill Level Cap 13
 
 **Age 2**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 13.
 
-**Prerequisites:** [Lumbermill level 12 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-12-cap).
+**Prerequisites:** [Lumbermill Level Cap 12](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-12).
 
 **Quest:** Collect 86,520 Wood.
 
-## Logger upgrade 5
+## Logger Work Speed 2
 
 **Age 2**
 
-[Logger](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Logger) action speed +2%.
+[Logger](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Logger) action time reduced by 2%.
 
-**Prerequisites:** [Lumbermill level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-13-cap).
+**Prerequisites:** [Lumbermill Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-13); [Logger Work Speed 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#logger-work-speed-1).
 
 **Quest:** Collect 2,532 Wood.
 
-## Lumbermill level 14 cap
+## Lumbermill Discount 3
+
+**Age 2**
+
+[Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) costs reduced by 5%.
+
+**Prerequisites:** [Lumbermill Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-13); [Lumbermill Discount 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-discount-2).
+
+**Quest:** Collect 15,000 Wood.
+
+## Lumbermill Level Cap 14
 
 **Age 2**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 14.
 
-**Prerequisites:** [Lumbermill level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-13-cap).
+**Prerequisites:** [Lumbermill Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-13).
 
 **Quest:** Collect 129,780 Wood.
 
-## Lumbermill upgrade 3
-
-**Age 2**
-
-[Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) costs reduced by 5%.
-
-**Prerequisites:** [Lumbermill level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-13-cap).
-
-**Quest:** Collect 15,000 Wood.
-
-## Lumbermill level 15 cap
+## Lumbermill Level Cap 15
 
 **Age 2**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 15.
 
-**Prerequisites:** [Lumbermill level 14 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-14-cap).
+**Prerequisites:** [Lumbermill Level Cap 14](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-14).
 
 **Quest:** Collect 194,670 Wood.
 
-## Logger upgrade 6
+## Logger Yield 3
 
 **Age 2**
 
 [Logger](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Logger) action output +5%.
 
-**Prerequisites:** [Lumbermill level 15 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-15-cap).
+**Prerequisites:** [Lumbermill Level Cap 15](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-15); [Logger Yield 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#logger-yield-2).
 
 **Quest:** Collect 3,798 Wood.
 
-## Lumbermill level 16 cap
+## Lumbermill Level Cap 16
 
 **Age 2**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 16.
 
-**Prerequisites:** [Lumbermill level 15 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-15-cap).
+**Prerequisites:** [Lumbermill Level Cap 15](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-15).
 
 **Quest:** Collect 292,005 Wood.
 
-## Lumbermill level 17 cap
+## Lumbermill Level Cap 17
 
 **Age 2**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 17.
 
-**Prerequisites:** [Lumbermill level 16 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-16-cap).
+**Prerequisites:** [Lumbermill Level Cap 16](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-16).
 
 **Quest:** Collect 438,008 Wood.
 
-## Lumbermill level 18 cap
+## Lumbermill Level Cap 18
 
 **Age 2**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 18.
 
-**Prerequisites:** [Lumbermill level 17 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-17-cap).
+**Prerequisites:** [Lumbermill Level Cap 17](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-17).
 
 **Quest:** Collect 657,012 Wood.
 
-## Logger upgrade 7
+## Logger Movement 2
 
 **Age 2**
 
 [Logger](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Logger) movement speed +2%.
 
-**Prerequisites:** [Lumbermill level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-18-cap).
+**Prerequisites:** [Lumbermill Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-18); [Logger Movement 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#logger-movement-1).
 
 **Quest:** Collect 5,697 Wood.
 
-## Lumbermill level 19 cap
-
-**Age 2**
-
-[Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 19.
-
-**Prerequisites:** [Lumbermill level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-18-cap).
-
-**Quest:** Collect 985,518 Wood.
-
-## Lumbermill upgrade 4
+## Lumbermill Discount 4
 
 **Age 2**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) costs reduced by 5%.
 
-**Prerequisites:** [Lumbermill level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-18-cap).
+**Prerequisites:** [Lumbermill Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-18); [Lumbermill Discount 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-discount-3).
 
 **Quest:** Collect 32,500 Wood.
 
-## Lumbermill level 20 cap
+## Lumbermill Level Cap 19
+
+**Age 2**
+
+[Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 19.
+
+**Prerequisites:** [Lumbermill Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-18).
+
+**Quest:** Collect 985,518 Wood.
+
+## Lumbermill Level Cap 20
 
 **Age 2**
 
 [Lumbermill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Lumbermill) maximum level 20.
 
-**Prerequisites:** [Lumbermill level 19 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-19-cap).
+**Prerequisites:** [Lumbermill Level Cap 19](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-19).
 
 **Quest:** Collect 1,478,277 Wood.
 
-## Logger upgrade 8
+## Logger Yield 4
 
 **Age 2**
 
 [Logger](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Logger) action output +5%.
 
-**Prerequisites:** [Lumbermill level 20 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-20-cap).
+**Prerequisites:** [Lumbermill Level Cap 20](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#lumbermill-level-cap-20); [Logger Yield 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Lumbermill-and-Logger#logger-yield-3).
 
 **Quest:** Collect 8,546 Wood.

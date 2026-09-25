@@ -10,7 +10,7 @@ Follow the prerequisite links to plan your route. An entry marked **Granted at t
 
 Unlock [Fountain](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fountain).
 
-**Prerequisites:** [Town Hall level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Town-Hall-and-Ages#town-hall-level-10-cap).
+**Prerequisites:** [Town Hall Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Town-Hall-and-Ages#town-hall-level-cap-10).
 
 **Quest:** Complete 1,000 new buildings.
 

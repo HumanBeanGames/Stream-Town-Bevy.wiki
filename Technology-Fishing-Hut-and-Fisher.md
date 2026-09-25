@@ -6,320 +6,320 @@ Follow the prerequisite links to plan your route. An entry marked **Granted at t
 
 ## Unlock Fishing Hut
 
-**Age 2** · **Granted at town start**
+**Age 1** · **Granted at town start**
 
 Unlock [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut).
 
-**Prerequisites:** [Windmill level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-10-cap).
+**Prerequisites:** None.
 
 **Quest:** already granted; no objective needs completing in a new town.
 
-## Fishing Hut level 2 cap
+## Fishing Hut Level Cap 2
 
-**Age 2**
+**Age 1**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 2.
 
 **Prerequisites:** [Unlock Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#unlock-fishing-hut).
 
-**Quest:** Collect 50,000 Food.
+**Quest:** Collect 1,500 Food.
 
-## Fishing Hut level 3 cap
+## Fishing Hut Level Cap 3
 
-**Age 2**
+**Age 1**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 3.
 
-**Prerequisites:** [Fishing Hut level 2 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-2-cap).
+**Prerequisites:** [Fishing Hut Level Cap 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-2).
 
-**Quest:** Collect 75,000 Food.
+**Quest:** Collect 2,250 Food.
 
-## Fisher upgrade 1
+## Fisher Work Speed 1
 
-**Age 2**
+**Age 1**
 
-[Fisher](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Fisher) action speed +2%.
+[Fisher](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Fisher) action time reduced by 2%.
 
-**Prerequisites:** [Fishing Hut level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-3-cap).
+**Prerequisites:** [Fishing Hut Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-3).
 
-**Quest:** Collect 15,000 Food.
+**Quest:** Collect 750 Food.
 
-## Fishing Hut level 4 cap
+## Fishing Hut Discount 1
 
-**Age 2**
+**Age 1**
+
+[Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) costs reduced by 5%.
+
+**Prerequisites:** [Fishing Hut Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-3).
+
+**Quest:** Collect 750 Food.
+
+## Fishing Hut Level Cap 4
+
+**Age 1**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 4.
 
-**Prerequisites:** [Fishing Hut level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-3-cap).
+**Prerequisites:** [Fishing Hut Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-3).
 
-**Quest:** Collect 112,500 Food.
+**Quest:** Collect 3,375 Food.
 
-## Fishing Hut upgrade 1
+## Fishing Hut Level Cap 5
 
-**Age 2**
-
-[Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) costs reduced by 5%.
-
-**Prerequisites:** [Fishing Hut level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-3-cap).
-
-**Quest:** Collect 15,000 Food.
-
-## Fishing Hut level 5 cap
-
-**Age 2**
+**Age 1**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 5.
 
-**Prerequisites:** [Fishing Hut level 4 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-4-cap).
+**Prerequisites:** [Fishing Hut Level Cap 4](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-4).
 
-**Quest:** Collect 168,750 Food.
+**Quest:** Collect 5,063 Food.
 
-## Fisher upgrade 2
+## Fisher Yield 1
 
-**Age 2**
+**Age 1**
 
 [Fisher](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Fisher) action output +5%.
 
-**Prerequisites:** [Fishing Hut level 5 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-5-cap).
+**Prerequisites:** [Fishing Hut Level Cap 5](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-5).
 
-**Quest:** Collect 22,500 Food.
+**Quest:** Collect 1,125 Food.
 
-## Fishing Hut level 6 cap
+## Fishing Hut Level Cap 6
 
-**Age 2**
+**Age 1**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 6.
 
-**Prerequisites:** [Fishing Hut level 5 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-5-cap).
+**Prerequisites:** [Fishing Hut Level Cap 5](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-5).
 
-**Quest:** Collect 253,125 Food.
+**Quest:** Collect 7,595 Food.
 
-## Fishing Hut level 7 cap
+## Fishing Hut Level Cap 7
 
-**Age 2**
+**Age 1**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 7.
 
-**Prerequisites:** [Fishing Hut level 6 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-6-cap).
+**Prerequisites:** [Fishing Hut Level Cap 6](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-6).
 
-**Quest:** Collect 379,688 Food.
+**Quest:** Collect 11,393 Food.
 
-## Fishing Hut level 8 cap
+## Fishing Hut Level Cap 8
 
-**Age 2**
+**Age 1**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 8.
 
-**Prerequisites:** [Fishing Hut level 7 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-7-cap).
+**Prerequisites:** [Fishing Hut Level Cap 7](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-7).
 
-**Quest:** Collect 569,532 Food.
+**Quest:** Collect 17,090 Food.
 
-## Fisher upgrade 3
+## Fisher Movement 1
 
-**Age 2**
+**Age 1**
 
 [Fisher](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Fisher) movement speed +2%.
 
-**Prerequisites:** [Fishing Hut level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-8-cap).
+**Prerequisites:** [Fishing Hut Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-8).
 
-**Quest:** Collect 33,750 Food.
+**Quest:** Collect 1,688 Food.
 
-## Fishing Hut level 9 cap
+## Fishing Hut Discount 2
 
-**Age 2**
-
-[Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 9.
-
-**Prerequisites:** [Fishing Hut level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-8-cap).
-
-**Quest:** Collect 854,298 Food.
-
-## Fishing Hut upgrade 2
-
-**Age 2**
+**Age 1**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) costs reduced by 5%.
 
-**Prerequisites:** [Fishing Hut level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-8-cap).
+**Prerequisites:** [Fishing Hut Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-8); [Fishing Hut Discount 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-discount-1).
 
-**Quest:** Collect 25,000 Food.
+**Quest:** Collect 7,500 Food.
 
-## Fishing Hut level 10 cap
+## Fishing Hut Level Cap 9
 
-**Age 2**
+**Age 1**
+
+[Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 9.
+
+**Prerequisites:** [Fishing Hut Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-8).
+
+**Quest:** Collect 25,635 Food.
+
+## Fishing Hut Level Cap 10
+
+**Age 1**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 10.
 
-**Prerequisites:** [Fishing Hut level 9 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-9-cap).
+**Prerequisites:** [Fishing Hut Level Cap 9](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-9).
 
-**Quest:** Collect 1,281,447 Food.
+**Quest:** Collect 38,453 Food.
 
-## Fisher upgrade 4
+## Fisher Yield 2
 
-**Age 2**
+**Age 1**
 
 [Fisher](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Fisher) action output +5%.
 
-**Prerequisites:** [Fishing Hut level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-10-cap).
+**Prerequisites:** [Fishing Hut Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-10); [Fisher Yield 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fisher-yield-1).
 
-**Quest:** Collect 50,625 Food.
+**Quest:** Collect 2,532 Food.
 
-## Fishing Hut level 11 cap
+## Fishing Hut Level Cap 11
 
 **Age 2**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 11.
 
-**Prerequisites:** [Fishing Hut level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-10-cap).
+**Prerequisites:** [Fishing Hut Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-10).
 
-**Quest:** Collect 1,922,171 Food.
+**Quest:** Collect 57,680 Food.
 
-## Fishing Hut level 12 cap
+## Fishing Hut Level Cap 12
 
 **Age 2**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 12.
 
-**Prerequisites:** [Fishing Hut level 11 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-11-cap).
+**Prerequisites:** [Fishing Hut Level Cap 11](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-11).
 
-**Quest:** Collect 2,883,257 Food.
+**Quest:** Collect 86,520 Food.
 
-## Fishing Hut level 13 cap
+## Fishing Hut Level Cap 13
 
 **Age 2**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 13.
 
-**Prerequisites:** [Fishing Hut level 12 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-12-cap).
+**Prerequisites:** [Fishing Hut Level Cap 12](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-12).
 
-**Quest:** Collect 4,324,886 Food.
+**Quest:** Collect 129,780 Food.
 
-## Fisher upgrade 5
+## Fisher Work Speed 2
 
 **Age 2**
 
-[Fisher](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Fisher) action speed +2%.
+[Fisher](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Fisher) action time reduced by 2%.
 
-**Prerequisites:** [Fishing Hut level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-13-cap).
+**Prerequisites:** [Fishing Hut Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-13); [Fisher Work Speed 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fisher-work-speed-1).
 
-**Quest:** Collect 75,938 Food.
+**Quest:** Collect 3,798 Food.
 
-## Fishing Hut level 14 cap
+## Fishing Hut Discount 3
+
+**Age 2**
+
+[Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) costs reduced by 5%.
+
+**Prerequisites:** [Fishing Hut Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-13); [Fishing Hut Discount 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-discount-2).
+
+**Quest:** Collect 22,500 Food.
+
+## Fishing Hut Level Cap 14
 
 **Age 2**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 14.
 
-**Prerequisites:** [Fishing Hut level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-13-cap).
+**Prerequisites:** [Fishing Hut Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-13).
 
-**Quest:** Collect 6,487,329 Food.
+**Quest:** Collect 194,670 Food.
 
-## Fishing Hut upgrade 3
-
-**Age 2**
-
-[Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) costs reduced by 5%.
-
-**Prerequisites:** [Fishing Hut level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-13-cap).
-
-**Quest:** Collect 40,000 Food.
-
-## Fishing Hut level 15 cap
+## Fishing Hut Level Cap 15
 
 **Age 2**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 15.
 
-**Prerequisites:** [Fishing Hut level 14 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-14-cap).
+**Prerequisites:** [Fishing Hut Level Cap 14](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-14).
 
-**Quest:** Collect 9,730,994 Food.
+**Quest:** Collect 292,005 Food.
 
-## Fisher upgrade 6
+## Fisher Yield 3
 
 **Age 2**
 
 [Fisher](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Fisher) action output +5%.
 
-**Prerequisites:** [Fishing Hut level 15 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-15-cap).
+**Prerequisites:** [Fishing Hut Level Cap 15](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-15); [Fisher Yield 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fisher-yield-2).
 
-**Quest:** Collect 113,907 Food.
+**Quest:** Collect 5,697 Food.
 
-## Fishing Hut level 16 cap
+## Fishing Hut Level Cap 16
 
 **Age 2**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 16.
 
-**Prerequisites:** [Fishing Hut level 15 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-15-cap).
+**Prerequisites:** [Fishing Hut Level Cap 15](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-15).
 
-**Quest:** Collect 14,596,491 Food.
+**Quest:** Collect 438,008 Food.
 
-## Fishing Hut level 17 cap
+## Fishing Hut Level Cap 17
 
 **Age 2**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 17.
 
-**Prerequisites:** [Fishing Hut level 16 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-16-cap).
+**Prerequisites:** [Fishing Hut Level Cap 16](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-16).
 
-**Quest:** Collect 21,894,737 Food.
+**Quest:** Collect 657,012 Food.
 
-## Fishing Hut level 18 cap
+## Fishing Hut Level Cap 18
 
 **Age 2**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 18.
 
-**Prerequisites:** [Fishing Hut level 17 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-17-cap).
+**Prerequisites:** [Fishing Hut Level Cap 17](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-17).
 
-**Quest:** Collect 32,842,106 Food.
+**Quest:** Collect 985,518 Food.
 
-## Fisher upgrade 7
+## Fisher Movement 2
 
 **Age 2**
 
 [Fisher](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Fisher) movement speed +2%.
 
-**Prerequisites:** [Fishing Hut level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-18-cap).
+**Prerequisites:** [Fishing Hut Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-18); [Fisher Movement 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fisher-movement-1).
 
-**Quest:** Collect 170,861 Food.
+**Quest:** Collect 8,546 Food.
 
-## Fishing Hut level 19 cap
-
-**Age 2**
-
-[Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 19.
-
-**Prerequisites:** [Fishing Hut level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-18-cap).
-
-**Quest:** Collect 49,263,159 Food.
-
-## Fishing Hut upgrade 4
+## Fishing Hut Discount 4
 
 **Age 2**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) costs reduced by 5%.
 
-**Prerequisites:** [Fishing Hut level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-18-cap).
+**Prerequisites:** [Fishing Hut Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-18); [Fishing Hut Discount 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-discount-3).
 
-**Quest:** Collect 50,000 Food.
+**Quest:** Collect 48,750 Food.
 
-## Fishing Hut level 20 cap
+## Fishing Hut Level Cap 19
+
+**Age 2**
+
+[Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 19.
+
+**Prerequisites:** [Fishing Hut Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-18).
+
+**Quest:** Collect 1,478,277 Food.
+
+## Fishing Hut Level Cap 20
 
 **Age 2**
 
 [Fishing Hut](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Fishing-Hut) maximum level 20.
 
-**Prerequisites:** [Fishing Hut level 19 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-19-cap).
+**Prerequisites:** [Fishing Hut Level Cap 19](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-19).
 
-**Quest:** Collect 73,894,739 Food.
+**Quest:** Collect 2,217,416 Food.
 
-## Fisher upgrade 8
+## Fisher Yield 4
 
 **Age 2**
 
 [Fisher](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Fisher) action output +5%.
 
-**Prerequisites:** [Fishing Hut level 20 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-20-cap).
+**Prerequisites:** [Fishing Hut Level Cap 20](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-cap-20); [Fisher Yield 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fisher-yield-3).
 
-**Quest:** Collect 256,292 Food.
+**Quest:** Collect 12,819 Food.

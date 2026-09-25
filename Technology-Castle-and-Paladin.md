@@ -10,11 +10,11 @@ Follow the prerequisite links to plan your route. An entry marked **Granted at t
 
 Unlock [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle).
 
-**Prerequisites:** [Barracks level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Barracks-and-Soldier#barracks-level-10-cap).
+**Prerequisites:** [Barracks Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Barracks-and-Soldier#barracks-level-cap-10).
 
 **Quest:** Collect 150,000 Gold.
 
-## Castle level 2 cap
+## Castle Level Cap 2
 
 **Age 2**
 
@@ -24,302 +24,302 @@ Unlock [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building
 
 **Quest:** Collect 200,000 Gold.
 
-## Castle level 3 cap
+## Castle Level Cap 3
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 3.
 
-**Prerequisites:** [Castle level 2 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-2-cap).
+**Prerequisites:** [Castle Level Cap 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-2).
 
 **Quest:** Collect 300,000 Gold.
 
-## Castle level 4 cap
+## Castle Discount 1
+
+**Age 2**
+
+[Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) costs reduced by 5%.
+
+**Prerequisites:** [Castle Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-3).
+
+**Quest:** Collect 50,000 Ore; Collect 50,000 Gold.
+
+## Castle Level Cap 4
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 4.
 
-**Prerequisites:** [Castle level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-3-cap).
+**Prerequisites:** [Castle Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-3).
 
 **Quest:** Collect 450,000 Gold.
 
-## Castle upgrade 1
+## Paladin Work Speed 1
 
 **Age 2**
 
-[Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) costs reduced by 5%.
+[Paladin](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Paladin) action time reduced by 2%.
 
-**Prerequisites:** [Castle level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-3-cap).
-
-**Quest:** Collect 50,000 Ore; Collect 50,000 Gold.
-
-## Paladin upgrade 1
-
-**Age 2**
-
-[Paladin](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Paladin) action speed +2%.
-
-**Prerequisites:** [Castle level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-3-cap).
+**Prerequisites:** [Castle Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-3).
 
 **Quest:** Kill 300 enemies.
 
-## Castle level 5 cap
+## Castle Level Cap 5
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 5.
 
-**Prerequisites:** [Castle level 4 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-4-cap).
+**Prerequisites:** [Castle Level Cap 4](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-4).
 
 **Quest:** Collect 675,000 Gold.
 
-## Castle level 6 cap
+## Castle Level Cap 6
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 6.
 
-**Prerequisites:** [Castle level 5 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-5-cap).
+**Prerequisites:** [Castle Level Cap 5](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-5).
 
 **Quest:** Collect 1,012,500 Gold.
 
-## Paladin upgrade 2
+## Paladin Power 1
 
 **Age 2**
 
 [Paladin](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Paladin) action output +5%.
 
-**Prerequisites:** [Castle level 5 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-5-cap).
+**Prerequisites:** [Castle Level Cap 5](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-5).
 
 **Quest:** Kill 450 enemies.
 
-## Castle level 7 cap
+## Castle Level Cap 7
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 7.
 
-**Prerequisites:** [Castle level 6 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-6-cap).
+**Prerequisites:** [Castle Level Cap 6](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-6).
 
 **Quest:** Collect 1,518,750 Gold.
 
-## Castle level 8 cap
+## Castle Level Cap 8
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 8.
 
-**Prerequisites:** [Castle level 7 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-7-cap).
+**Prerequisites:** [Castle Level Cap 7](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-7).
 
 **Quest:** Collect 2,278,125 Gold.
 
-## Castle level 9 cap
+## Castle Discount 2
+
+**Age 2**
+
+[Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) costs reduced by 5%.
+
+**Prerequisites:** [Castle Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-8); [Castle Discount 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-discount-1).
+
+**Quest:** Collect 100,000 Ore; Collect 100,000 Gold.
+
+## Castle Level Cap 9
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 9.
 
-**Prerequisites:** [Castle level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-8-cap).
+**Prerequisites:** [Castle Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-8).
 
 **Quest:** Collect 3,417,188 Gold.
 
-## Castle upgrade 2
-
-**Age 2**
-
-[Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) costs reduced by 5%.
-
-**Prerequisites:** [Castle level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-8-cap).
-
-**Quest:** Collect 100,000 Ore; Collect 100,000 Gold.
-
-## Paladin upgrade 3
+## Paladin Movement 1
 
 **Age 2**
 
 [Paladin](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Paladin) movement speed +2%.
 
-**Prerequisites:** [Castle level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-8-cap).
+**Prerequisites:** [Castle Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-8).
 
 **Quest:** Kill 675 enemies.
 
-## Castle level 10 cap
+## Castle Level Cap 10
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 10.
 
-**Prerequisites:** [Castle level 9 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-9-cap).
+**Prerequisites:** [Castle Level Cap 9](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-9).
 
 **Quest:** Collect 5,125,782 Gold.
 
-## Castle level 11 cap
+## Castle Level Cap 11
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 11.
 
-**Prerequisites:** [Castle level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-10-cap).
+**Prerequisites:** [Castle Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-10).
 
 **Quest:** Collect 7,688,673 Gold.
 
-## Paladin upgrade 4
+## Paladin Power 2
 
 **Age 2**
 
 [Paladin](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Paladin) action output +5%.
 
-**Prerequisites:** [Castle level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-10-cap).
+**Prerequisites:** [Castle Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-10); [Paladin Power 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#paladin-power-1).
 
 **Quest:** Kill 1,013 enemies.
 
-## Castle level 12 cap
+## Castle Level Cap 12
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 12.
 
-**Prerequisites:** [Castle level 11 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-11-cap).
+**Prerequisites:** [Castle Level Cap 11](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-11).
 
 **Quest:** Collect 11,533,010 Gold.
 
-## Castle level 13 cap
+## Castle Level Cap 13
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 13.
 
-**Prerequisites:** [Castle level 12 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-12-cap).
+**Prerequisites:** [Castle Level Cap 12](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-12).
 
 **Quest:** Collect 17,299,515 Gold.
 
-## Castle level 14 cap
+## Castle Discount 3
+
+**Age 2**
+
+[Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) costs reduced by 5%.
+
+**Prerequisites:** [Castle Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-13); [Castle Discount 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-discount-2).
+
+**Quest:** Collect 100,000 Ore; Collect 100,000 Gold.
+
+## Castle Level Cap 14
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 14.
 
-**Prerequisites:** [Castle level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-13-cap).
+**Prerequisites:** [Castle Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-13).
 
 **Quest:** Collect 25,949,273 Gold.
 
-## Castle upgrade 3
+## Paladin Work Speed 2
 
 **Age 2**
 
-[Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) costs reduced by 5%.
+[Paladin](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Paladin) action time reduced by 2%.
 
-**Prerequisites:** [Castle level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-13-cap).
-
-**Quest:** Collect 100,000 Ore; Collect 100,000 Gold.
-
-## Paladin upgrade 5
-
-**Age 2**
-
-[Paladin](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Paladin) action speed +2%.
-
-**Prerequisites:** [Castle level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-13-cap).
+**Prerequisites:** [Castle Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-13); [Paladin Work Speed 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#paladin-work-speed-1).
 
 **Quest:** Kill 1,520 enemies.
 
-## Castle level 15 cap
+## Castle Level Cap 15
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 15.
 
-**Prerequisites:** [Castle level 14 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-14-cap).
+**Prerequisites:** [Castle Level Cap 14](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-14).
 
 **Quest:** Collect 38,923,910 Gold.
 
-## Castle level 16 cap
+## Castle Level Cap 16
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 16.
 
-**Prerequisites:** [Castle level 15 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-15-cap).
+**Prerequisites:** [Castle Level Cap 15](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-15).
 
 **Quest:** Collect 58,385,865 Gold.
 
-## Paladin upgrade 6
+## Paladin Power 3
 
 **Age 2**
 
 [Paladin](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Paladin) action output +5%.
 
-**Prerequisites:** [Castle level 15 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-15-cap).
+**Prerequisites:** [Castle Level Cap 15](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-15); [Paladin Power 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#paladin-power-2).
 
 **Quest:** Kill 2,280 enemies.
 
-## Castle level 17 cap
+## Castle Level Cap 17
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 17.
 
-**Prerequisites:** [Castle level 16 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-16-cap).
+**Prerequisites:** [Castle Level Cap 16](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-16).
 
 **Quest:** Collect 87,578,798 Gold.
 
-## Castle level 18 cap
+## Castle Level Cap 18
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 18.
 
-**Prerequisites:** [Castle level 17 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-17-cap).
+**Prerequisites:** [Castle Level Cap 17](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-17).
 
 **Quest:** Collect 131,368,197 Gold.
 
-## Castle level 19 cap
-
-**Age 2**
-
-[Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 19.
-
-**Prerequisites:** [Castle level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-18-cap).
-
-**Quest:** Collect 197,052,296 Gold.
-
-## Castle upgrade 4
+## Castle Discount 4
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) costs reduced by 5%.
 
-**Prerequisites:** [Castle level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-18-cap).
+**Prerequisites:** [Castle Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-18); [Castle Discount 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-discount-3).
 
 **Quest:** Collect 100,000 Ore; Collect 100,000 Gold.
 
-## Paladin upgrade 7
+## Castle Level Cap 19
+
+**Age 2**
+
+[Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 19.
+
+**Prerequisites:** [Castle Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-18).
+
+**Quest:** Collect 197,052,296 Gold.
+
+## Paladin Movement 2
 
 **Age 2**
 
 [Paladin](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Paladin) movement speed +2%.
 
-**Prerequisites:** [Castle level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-18-cap).
+**Prerequisites:** [Castle Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-18); [Paladin Movement 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#paladin-movement-1).
 
 **Quest:** Kill 3,420 enemies.
 
-## Castle level 20 cap
+## Castle Level Cap 20
 
 **Age 2**
 
 [Castle](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Castle) maximum level 20.
 
-**Prerequisites:** [Castle level 19 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-19-cap).
+**Prerequisites:** [Castle Level Cap 19](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-19).
 
 **Quest:** Collect 295,578,444 Gold.
 
-## Paladin upgrade 8
+## Paladin Power 4
 
 **Age 2**
 
 [Paladin](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Paladin) action output +5%.
 
-**Prerequisites:** [Castle level 20 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-20-cap).
+**Prerequisites:** [Castle Level Cap 20](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#castle-level-cap-20); [Paladin Power 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Castle-and-Paladin#paladin-power-3).
 
 **Quest:** Kill 5,130 enemies.

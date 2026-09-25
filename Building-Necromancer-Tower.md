@@ -6,7 +6,7 @@ Provides Necromancer spaces and a town-wide kill-XP bonus when levelled. Its nam
 
 ## Availability
 
-Research [Unlock Necro Tower](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Necromancer-Tower-and-Necromancer#unlock-necro-tower).
+Research [Unlock Necro Tower](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Necromancer-Tower-and-Necromancer#unlock-necromancer-tower).
 
 Command name: **`NecromancerTower`**. Inspect an existing instance with `!bid NecromancerTower` and `!info NecromancerTower <BID>`. Place an unlocked copy with `!build NecromancerTower`.
 

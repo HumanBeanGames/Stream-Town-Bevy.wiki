@@ -19,13 +19,19 @@ The research ballot lasts **60 seconds after the first vote**; an untouched ball
 | Research wording | Meaning |
 | --- | --- |
 | Unlock a building | The type becomes available to place; you still pay and construct it |
-| Boost maximum level to N | Buildings of that type may be upgraded to N; their current levels do not change |
+| Level Cap N | Buildings of that type may be upgraded to N; their current levels do not change |
 | Improve a profession | Applies the specified effective role bonus |
-| Reduce construction cost | Reduces costs for the specified buildings; applicable discounts also affect upgrades |
-| Increase storage | Improves matching storage buildings' capacity contribution |
+| Discount N | Reduces construction and upgrade costs for the named building types |
+| Storage Capacity N | Improves matching storage buildings' capacity contribution; the town's base capacity stays the same |
 | Advance to Age 2 | Opens the next age after the Town Hall requirement and quest are met |
 
-Most level-cap branches currently go as high as **level 20**, but the available cap in your town is only the highest cap it has actually researched. Use `!cost <BuildingName>` to check it.
+Every levelled building available through the current research tree has a complete ladder to **level 20**, including Nursery, Prospector Hut, Greenhouse, Guardhouse and Paths. The available cap in your town is only the highest cap it has actually researched. Use `!cost <BuildingName>` to check it. Decorations are not levelled; the unavailable Forge has no research branch.
+
+Early building branches offer levels **2–10 in Age 1**, then **11–20 in Age 2**. This includes the Farm and Fishing Hut, which are now starting buildings. Buildings unlocked in Age 2 retain their Age 2 requirements throughout their ladders.
+
+Numbered bonuses describe their effect: for example, **Ore Storage Discount 1** reduces Ore Storage construction and upgrade costs by 5%, while **Ore Storage Capacity 1** increases the capacity provided by Ore Storage buildings by 5%. Further ranks require the preceding rank of that same bonus as well as the listed building research. Discounts and percentage bonuses add together rather than compound.
+
+The regeneration buildings and Guardhouse have four discount ranks, reached through their level 3, 8, 13 and 18 caps. Each grants a further 5% discount, for 20% in total. Cap research permits an upgrade; paying for and constructing the upgrade remains a separate step.
 
 ## Advancing to Age 2
 
@@ -37,12 +43,12 @@ Town age, a particular building's appearance age and its numeric level are separ
 
 ## What is available at the start
 
-The Town Hall, Tower, Lumbermill, Stonemason, Windmill, Fishing Hut, Farm, Nursery, Prospector Hut, Greenhouse and House begin unlocked. Streetlights are also available immediately. This does not grant all later level caps or improvements. Some starting unlocks retain an Age 2 label in the tree but are already granted in a new town.
+The Town Hall, Tower, Lumbermill, Stonemason, Windmill, Fishing Hut, Farm, Nursery, Prospector Hut, Greenhouse and House begin unlocked. Streetlights are also available immediately. This does not grant all later level caps or improvements. Starting unlocks are labelled Age 1 and need no prerequisite research.
 
 ## Reading the complete tree
 
 The [Technology Branches directory](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Branches) contains a page for every branch, listing each technology, prerequisites, age, effects and quest requirements. Follow the prerequisite links backward to plan a route; you cannot directly select an arbitrary locked technology through a normal player command.
 
-Current limitation: technologies labelled as improvements for **all roles** do not currently affect citizen statistics. The branch reference flags these entries. Role-specific improvements, building cost reductions, level caps and storage bonuses work through their own rules.
+**Citizen Health**, **Citizen Recovery** and **Citizen Movement** apply across professions and stack with profession-specific research. All ranks together grant +20% maximum health, +10% health regeneration and +4% movement speed. Recovery improves both the free passive regeneration and any profession regeneration. Enemies receive none of these bonuses. The former citizen defence research now grants health, since the displayed Defence statistic does not reduce incoming damage.
 
 See [Quests and Objectives](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Quests-and-Objectives) for exactly what counts, especially collection, buying and selling.

@@ -11,7 +11,7 @@ Every citizen starts with **100 base maximum health**, counted once. Each level 
 | Defender, Soldier, Ranger, Wizard, Necromancer, Paladin | 1 HP (1% of base health) |
 | All other professions, including Ruler and Priest | 0.5 HP (0.5% of base health) |
 
-Before any effective role-specific research bonus:
+Before research bonuses:
 
 `maximum health = 100 + floor(0.5 × non-military levels gained + 1 × military levels gained)`
 
@@ -30,7 +30,7 @@ For comparison, these totals assume **only one profession has been levelled** an
 | 100 | 149 | 199 |
 | 1,000 | 599 | 1,099 |
 
-If applicable, the active profession's role-specific health research is applied after this calculation; those research percentages add together. The current technologies described as affecting **all roles** do not currently change citizen statistics, so do not count their advertised global health bonuses in this table.
+**Citizen Health** research applies after this calculation and stacks additively with any active profession-specific health research. Each Citizen Health rank adds 5%, up to 20% across four ranks. For example, the 145-HP profession history above becomes **174 maximum HP** with all four ranks. These bonuses do not benefit enemies.
 
 Changing professions keeps all health earned from levels. When your maximum increases, the increase is also added to current health. Switching jobs does not refill your health bar or discard another profession's health contribution.
 
@@ -39,6 +39,8 @@ Changing professions keeps all health earned from levels. When your maximum incr
 Citizens retreat toward the Town Hall below **25% health** and remain in recovery until fully healed. Priests and Paladins provide healing.
 
 Every living citizen, including NPC recruits and Guardhouse defenders, passively regenerates **0.1% of their maximum health per second**, without spending Food. At 100 maximum HP this is 0.1 HP/second (1 HP every 10 seconds); at 1,000 maximum HP it is 1 HP/second. Fractional healing accumulates between updates. Regeneration stops at full health and cannot revive a dead citizen.
+
+**Citizen Recovery** research adds 5% to regeneration per rank, up to 10%. With both ranks, passive regeneration becomes **0.11% of maximum health per second**. The same research also improves profession regeneration, while its Food requirement remains in place.
 
 Profession bonuses add to this passive healing. Builder, Defender and Necromancer gain **0.001 health per second per profession level after level 1** as a profession regeneration bonus; at level 100 this adds 0.099 HP/second. These additional bonuses use town Food, so empty Food stock can prevent the bonus healing, but never the universal passive healing. Other current professions have no regeneration growth from their own levels.
 

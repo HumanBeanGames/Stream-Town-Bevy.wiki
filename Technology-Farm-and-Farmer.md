@@ -6,320 +6,320 @@ Follow the prerequisite links to plan your route. An entry marked **Granted at t
 
 ## Unlock Farm
 
-**Age 2** · **Granted at town start**
+**Age 1** · **Granted at town start**
 
 Unlock [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm).
 
-**Prerequisites:** [Fishing Hut level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Fishing-Hut-and-Fisher#fishing-hut-level-10-cap).
+**Prerequisites:** None.
 
 **Quest:** already granted; no objective needs completing in a new town.
 
-## Farm level 2 cap
+## Farm Level Cap 2
 
-**Age 2**
+**Age 1**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 2.
 
 **Prerequisites:** [Unlock Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#unlock-farm).
 
-**Quest:** Collect 75,000 Food.
+**Quest:** Collect 2,000 Food.
 
-## Farm level 3 cap
+## Farm Level Cap 3
 
-**Age 2**
+**Age 1**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 3.
 
-**Prerequisites:** [Farm level 2 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-2-cap).
+**Prerequisites:** [Farm Level Cap 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-2).
 
-**Quest:** Collect 112,500 Food.
+**Quest:** Collect 3,000 Food.
 
-## Farm level 4 cap
+## Farm Discount 1
 
-**Age 2**
+**Age 1**
+
+[Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) costs reduced by 5%.
+
+**Prerequisites:** [Farm Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-3).
+
+**Quest:** Collect 1,000 Food.
+
+## Farm Level Cap 4
+
+**Age 1**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 4.
 
-**Prerequisites:** [Farm level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-3-cap).
+**Prerequisites:** [Farm Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-3).
 
-**Quest:** Collect 168,750 Food.
+**Quest:** Collect 4,500 Food.
 
-## Farm upgrade 1
+## Farmer Work Speed 1
 
-**Age 2**
+**Age 1**
 
-[Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) costs reduced by 5%.
+[Farmer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Farmer) action time reduced by 2%.
 
-**Prerequisites:** [Farm level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-3-cap).
+**Prerequisites:** [Farm Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-3).
 
-**Quest:** Collect 35,000 Food.
+**Quest:** Collect 1,000 Food.
 
-## Farmer upgrade 1
+## Farm Level Cap 5
 
-**Age 2**
-
-[Farmer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Farmer) action speed +2%.
-
-**Prerequisites:** [Farm level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-3-cap).
-
-**Quest:** Collect 35,000 Food.
-
-## Farm level 5 cap
-
-**Age 2**
+**Age 1**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 5.
 
-**Prerequisites:** [Farm level 4 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-4-cap).
+**Prerequisites:** [Farm Level Cap 4](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-4).
 
-**Quest:** Collect 253,125 Food.
+**Quest:** Collect 6,750 Food.
 
-## Farm level 6 cap
+## Farm Level Cap 6
 
-**Age 2**
+**Age 1**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 6.
 
-**Prerequisites:** [Farm level 5 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-5-cap).
+**Prerequisites:** [Farm Level Cap 5](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-5).
 
-**Quest:** Collect 379,688 Food.
+**Quest:** Collect 10,125 Food.
 
-## Farmer upgrade 2
+## Farmer Yield 1
 
-**Age 2**
+**Age 1**
 
 [Farmer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Farmer) action output +5%.
 
-**Prerequisites:** [Farm level 5 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-5-cap).
+**Prerequisites:** [Farm Level Cap 5](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-5).
 
-**Quest:** Collect 52,500 Food.
+**Quest:** Collect 1,500 Food.
 
-## Farm level 7 cap
+## Farm Level Cap 7
 
-**Age 2**
+**Age 1**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 7.
 
-**Prerequisites:** [Farm level 6 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-6-cap).
+**Prerequisites:** [Farm Level Cap 6](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-6).
 
-**Quest:** Collect 569,532 Food.
+**Quest:** Collect 15,188 Food.
 
-## Farm level 8 cap
+## Farm Level Cap 8
 
-**Age 2**
+**Age 1**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 8.
 
-**Prerequisites:** [Farm level 7 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-7-cap).
+**Prerequisites:** [Farm Level Cap 7](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-7).
 
-**Quest:** Collect 854,298 Food.
+**Quest:** Collect 22,782 Food.
 
-## Farm level 9 cap
+## Farm Discount 2
 
-**Age 2**
-
-[Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 9.
-
-**Prerequisites:** [Farm level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-8-cap).
-
-**Quest:** Collect 1,281,447 Food.
-
-## Farm upgrade 2
-
-**Age 2**
+**Age 1**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) costs reduced by 5%.
 
-**Prerequisites:** [Farm level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-8-cap).
+**Prerequisites:** [Farm Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-8); [Farm Discount 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-discount-1).
 
-**Quest:** Collect 50,000 Food.
+**Quest:** Collect 10,000 Food.
 
-## Farmer upgrade 3
+## Farm Level Cap 9
 
-**Age 2**
+**Age 1**
+
+[Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 9.
+
+**Prerequisites:** [Farm Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-8).
+
+**Quest:** Collect 34,173 Food.
+
+## Farmer Movement 1
+
+**Age 1**
 
 [Farmer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Farmer) movement speed +2%.
 
-**Prerequisites:** [Farm level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-8-cap).
+**Prerequisites:** [Farm Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-8).
 
-**Quest:** Collect 78,750 Food.
+**Quest:** Collect 2,250 Food.
 
-## Farm level 10 cap
+## Farm Level Cap 10
 
-**Age 2**
+**Age 1**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 10.
 
-**Prerequisites:** [Farm level 9 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-9-cap).
+**Prerequisites:** [Farm Level Cap 9](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-9).
 
-**Quest:** Collect 1,922,171 Food.
+**Quest:** Collect 51,260 Food.
 
-## Farm level 11 cap
+## Farmer Yield 2
+
+**Age 1**
+
+[Farmer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Farmer) action output +5%.
+
+**Prerequisites:** [Farm Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-10); [Farmer Yield 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farmer-yield-1).
+
+**Quest:** Collect 3,376 Food.
+
+## Farm Level Cap 11
 
 **Age 2**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 11.
 
-**Prerequisites:** [Farm level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-10-cap).
+**Prerequisites:** [Farm Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-10).
 
-**Quest:** Collect 2,883,257 Food.
+**Quest:** Collect 76,890 Food.
 
-## Farmer upgrade 4
-
-**Age 2**
-
-[Farmer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Farmer) action output +5%.
-
-**Prerequisites:** [Farm level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-10-cap).
-
-**Quest:** Collect 118,125 Food.
-
-## Farm level 12 cap
+## Farm Level Cap 12
 
 **Age 2**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 12.
 
-**Prerequisites:** [Farm level 11 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-11-cap).
+**Prerequisites:** [Farm Level Cap 11](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-11).
 
-**Quest:** Collect 4,324,886 Food.
+**Quest:** Collect 115,335 Food.
 
-## Farm level 13 cap
+## Farm Level Cap 13
 
 **Age 2**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 13.
 
-**Prerequisites:** [Farm level 12 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-12-cap).
+**Prerequisites:** [Farm Level Cap 12](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-12).
 
-**Quest:** Collect 6,487,329 Food.
+**Quest:** Collect 173,003 Food.
 
-## Farm level 14 cap
+## Farm Discount 3
+
+**Age 2**
+
+[Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) costs reduced by 5%.
+
+**Prerequisites:** [Farm Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-13); [Farm Discount 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-discount-2).
+
+**Quest:** Collect 30,000 Food.
+
+## Farm Level Cap 14
 
 **Age 2**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 14.
 
-**Prerequisites:** [Farm level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-13-cap).
+**Prerequisites:** [Farm Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-13).
 
-**Quest:** Collect 9,730,994 Food.
+**Quest:** Collect 259,505 Food.
 
-## Farm upgrade 3
-
-**Age 2**
-
-[Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) costs reduced by 5%.
-
-**Prerequisites:** [Farm level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-13-cap).
-
-**Quest:** Collect 100,000 Food.
-
-## Farmer upgrade 5
+## Farmer Work Speed 2
 
 **Age 2**
 
-[Farmer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Farmer) action speed +2%.
+[Farmer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Farmer) action time reduced by 2%.
 
-**Prerequisites:** [Farm level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-13-cap).
+**Prerequisites:** [Farm Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-13); [Farmer Work Speed 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farmer-work-speed-1).
 
-**Quest:** Collect 177,188 Food.
+**Quest:** Collect 5,064 Food.
 
-## Farm level 15 cap
+## Farm Level Cap 15
 
 **Age 2**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 15.
 
-**Prerequisites:** [Farm level 14 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-14-cap).
+**Prerequisites:** [Farm Level Cap 14](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-14).
 
-**Quest:** Collect 14,596,491 Food.
+**Quest:** Collect 389,258 Food.
 
-## Farm level 16 cap
+## Farm Level Cap 16
 
 **Age 2**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 16.
 
-**Prerequisites:** [Farm level 15 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-15-cap).
+**Prerequisites:** [Farm Level Cap 15](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-15).
 
-**Quest:** Collect 21,894,737 Food.
+**Quest:** Collect 583,887 Food.
 
-## Farmer upgrade 6
+## Farmer Yield 3
 
 **Age 2**
 
 [Farmer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Farmer) action output +5%.
 
-**Prerequisites:** [Farm level 15 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-15-cap).
+**Prerequisites:** [Farm Level Cap 15](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-15); [Farmer Yield 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farmer-yield-2).
 
-**Quest:** Collect 265,782 Food.
+**Quest:** Collect 7,596 Food.
 
-## Farm level 17 cap
+## Farm Level Cap 17
 
 **Age 2**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 17.
 
-**Prerequisites:** [Farm level 16 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-16-cap).
+**Prerequisites:** [Farm Level Cap 16](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-16).
 
-**Quest:** Collect 32,842,106 Food.
+**Quest:** Collect 875,831 Food.
 
-## Farm level 18 cap
+## Farm Level Cap 18
 
 **Age 2**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 18.
 
-**Prerequisites:** [Farm level 17 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-17-cap).
+**Prerequisites:** [Farm Level Cap 17](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-17).
 
-**Quest:** Collect 49,263,159 Food.
+**Quest:** Collect 1,313,747 Food.
 
-## Farm level 19 cap
-
-**Age 2**
-
-[Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 19.
-
-**Prerequisites:** [Farm level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-18-cap).
-
-**Quest:** Collect 73,894,739 Food.
-
-## Farm upgrade 4
+## Farm Discount 4
 
 **Age 2**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) costs reduced by 5%.
 
-**Prerequisites:** [Farm level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-18-cap).
+**Prerequisites:** [Farm Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-18); [Farm Discount 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-discount-3).
 
-**Quest:** Collect 150,000 Food.
+**Quest:** Collect 65,000 Food.
 
-## Farmer upgrade 7
+## Farm Level Cap 19
+
+**Age 2**
+
+[Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 19.
+
+**Prerequisites:** [Farm Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-18).
+
+**Quest:** Collect 1,970,621 Food.
+
+## Farmer Movement 2
 
 **Age 2**
 
 [Farmer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Farmer) movement speed +2%.
 
-**Prerequisites:** [Farm level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-18-cap).
+**Prerequisites:** [Farm Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-18); [Farmer Movement 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farmer-movement-1).
 
-**Quest:** Collect 398,673 Food.
+**Quest:** Collect 11,394 Food.
 
-## Farm level 20 cap
+## Farm Level Cap 20
 
 **Age 2**
 
 [Farm](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Farm) maximum level 20.
 
-**Prerequisites:** [Farm level 19 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-19-cap).
+**Prerequisites:** [Farm Level Cap 19](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-19).
 
-**Quest:** Collect 110,842,109 Food.
+**Quest:** Collect 2,955,932 Food.
 
-## Farmer upgrade 8
+## Farmer Yield 4
 
 **Age 2**
 
 [Farmer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Farmer) action output +5%.
 
-**Prerequisites:** [Farm level 20 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-20-cap).
+**Prerequisites:** [Farm Level Cap 20](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farm-level-cap-20); [Farmer Yield 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Farm-and-Farmer#farmer-yield-3).
 
-**Quest:** Collect 598,010 Food.
+**Quest:** Collect 17,092 Food.

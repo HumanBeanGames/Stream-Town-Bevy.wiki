@@ -10,11 +10,11 @@ Follow the prerequisite links to plan your route. An entry marked **Granted at t
 
 Unlock [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House).
 
-**Prerequisites:** [Unlock Town Hall](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Town-Hall-and-Ages#unlock-town-hall).
+**Prerequisites:** None.
 
 **Quest:** already granted; no objective needs completing in a new town.
 
-## House level 2 cap
+## House Level Cap 2
 
 **Age 1**
 
@@ -24,302 +24,302 @@ Unlock [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-
 
 **Quest:** Sell 1,000 resource units (net of purchases).
 
-## House level 3 cap
+## House Level Cap 3
 
 **Age 1**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 3.
 
-**Prerequisites:** [House level 2 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-2-cap).
+**Prerequisites:** [House Level Cap 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-2).
 
 **Quest:** Sell 1,500 resource units (net of purchases).
 
-## House level 4 cap
+## Citizen Health 1
+
+**Age 1**
+
+All professions: maximum health +5%.
+
+**Prerequisites:** [House Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-3).
+
+**Quest:** Kill 10 enemies.
+
+## House Discount 1
+
+**Age 1**
+
+[House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) costs reduced by 5%.
+
+**Prerequisites:** [House Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-3).
+
+**Quest:** Kill 20 goblin.
+
+## House Level Cap 4
 
 **Age 1**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 4.
 
-**Prerequisites:** [House level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-3-cap).
+**Prerequisites:** [House Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-3).
 
 **Quest:** Sell 2,250 resource units (net of purchases).
 
-## House upgrade 1
-
-**Age 1**
-
-[House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) costs reduced by 5%.
-
-**Prerequisites:** [House level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-3-cap).
-
-**Quest:** Kill 20 goblin.
-
-## Player upgrade 1
-
-**Age 1**
-
-Advertised all-role bonus: All roles have 5% more health; **currently does not affect citizen statistics**.
-
-**Prerequisites:** [House level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-3-cap).
-
-**Quest:** Kill 10 enemies.
-
-## House level 5 cap
+## House Level Cap 5
 
 **Age 1**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 5.
 
-**Prerequisites:** [House level 4 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-4-cap).
+**Prerequisites:** [House Level Cap 4](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-4).
 
 **Quest:** Sell 3,375 resource units (net of purchases).
 
-## House level 6 cap
+## Citizen Recovery 1
+
+**Age 1**
+
+All professions: health regeneration +5%.
+
+**Prerequisites:** [House Level Cap 5](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-5).
+
+**Quest:** Kill 30 enemies.
+
+## House Level Cap 6
 
 **Age 1**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 6.
 
-**Prerequisites:** [House level 5 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-5-cap).
+**Prerequisites:** [House Level Cap 5](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-5).
 
 **Quest:** Sell 5,063 resource units (net of purchases).
 
-## Player upgrade 2
-
-**Age 1**
-
-Advertised all-role bonus: All roles have 5% faster health regen; **currently does not affect citizen statistics**.
-
-**Prerequisites:** [House level 5 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-5-cap).
-
-**Quest:** Kill 30 enemies.
-
-## House level 7 cap
+## House Level Cap 7
 
 **Age 1**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 7.
 
-**Prerequisites:** [House level 6 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-6-cap).
+**Prerequisites:** [House Level Cap 6](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-6).
 
 **Quest:** Sell 7,595 resource units (net of purchases).
 
-## House level 8 cap
+## House Level Cap 8
 
 **Age 1**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 8.
 
-**Prerequisites:** [House level 7 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-7-cap).
+**Prerequisites:** [House Level Cap 7](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-7).
 
 **Quest:** Sell 11,393 resource units (net of purchases).
 
-## House level 9 cap
+## Citizen Health 2
+
+**Age 1**
+
+All professions: maximum health +5%.
+
+**Prerequisites:** [House Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-8); [Citizen Health 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#citizen-health-1).
+
+**Quest:** Kill 100 enemies.
+
+## House Discount 2
+
+**Age 1**
+
+[House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) costs reduced by 5%.
+
+**Prerequisites:** [House Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-8); [House Discount 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-discount-1).
+
+**Quest:** Kill 10 blargul.
+
+## House Level Cap 9
 
 **Age 1**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 9.
 
-**Prerequisites:** [House level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-8-cap).
+**Prerequisites:** [House Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-8).
 
 **Quest:** Sell 17,090 resource units (net of purchases).
 
-## House upgrade 2
-
-**Age 1**
-
-[House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) costs reduced by 5%.
-
-**Prerequisites:** [House level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-8-cap).
-
-**Quest:** Kill 10 blargul.
-
-## Player upgrade 3
-
-**Age 1**
-
-Advertised all-role bonus: All roles have 5% more health; **currently does not affect citizen statistics**.
-
-**Prerequisites:** [House level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-8-cap).
-
-**Quest:** Kill 100 enemies.
-
-## House level 10 cap
+## House Level Cap 10
 
 **Age 1**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 10.
 
-**Prerequisites:** [House level 9 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-9-cap).
+**Prerequisites:** [House Level Cap 9](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-9).
 
 **Quest:** Sell 25,635 resource units (net of purchases).
 
-## Player upgrade 4
+## Citizen Recovery 2
 
 **Age 1**
 
-Advertised all-role bonus: All roles have 5% faster health regen; **currently does not affect citizen statistics**.
+All professions: health regeneration +5%.
 
-**Prerequisites:** [House level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-10-cap).
+**Prerequisites:** [House Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-10); [Citizen Recovery 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#citizen-recovery-1).
 
 **Quest:** Kill 250 enemies.
 
-## House level 11 cap
+## House Level Cap 11
 
 **Age 2**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 11; [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) can advance its appearance to Age 2 when its required level is reached.
 
-**Prerequisites:** [House level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-10-cap).
+**Prerequisites:** [House Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-10).
 
 **Quest:** Sell 38,453 resource units (net of purchases).
 
-## House level 12 cap
+## House Level Cap 12
 
 **Age 2**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 12.
 
-**Prerequisites:** [House level 11 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-11-cap).
+**Prerequisites:** [House Level Cap 11](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-11).
 
 **Quest:** Sell 57,680 resource units (net of purchases).
 
-## House level 13 cap
+## House Level Cap 13
 
 **Age 2**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 13.
 
-**Prerequisites:** [House level 12 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-12-cap).
+**Prerequisites:** [House Level Cap 12](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-12).
 
 **Quest:** Sell 86,520 resource units (net of purchases).
 
-## House level 14 cap
+## Citizen Movement 1
+
+**Age 2**
+
+All professions: movement speed +2%.
+
+**Prerequisites:** [House Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-13).
+
+**Quest:** Kill 500 enemies.
+
+## House Discount 3
+
+**Age 2**
+
+[House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) costs reduced by 5%.
+
+**Prerequisites:** [House Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-13); [House Discount 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-discount-2).
+
+**Quest:** Kill 50 goblin; Kill 20 blargul.
+
+## House Level Cap 14
 
 **Age 2**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 14.
 
-**Prerequisites:** [House level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-13-cap).
+**Prerequisites:** [House Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-13).
 
 **Quest:** Sell 129,780 resource units (net of purchases).
 
-## House upgrade 3
-
-**Age 2**
-
-[House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) costs reduced by 5%.
-
-**Prerequisites:** [House level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-13-cap).
-
-**Quest:** Kill 50 goblin; Kill 20 blargul.
-
-## Player upgrade 5
-
-**Age 2**
-
-Advertised all-role bonus: All roles move 2% faster; **currently does not affect citizen statistics**.
-
-**Prerequisites:** [House level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-13-cap).
-
-**Quest:** Kill 500 enemies.
-
-## House level 15 cap
+## House Level Cap 15
 
 **Age 2**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 15.
 
-**Prerequisites:** [House level 14 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-14-cap).
+**Prerequisites:** [House Level Cap 14](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-14).
 
 **Quest:** Sell 194,670 resource units (net of purchases).
 
-## House level 16 cap
+## Citizen Health 3
+
+**Age 2**
+
+All professions: maximum health +5%.
+
+**Prerequisites:** [House Level Cap 15](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-15); [Citizen Health 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#citizen-health-2).
+
+**Quest:** Kill 750 enemies.
+
+## House Level Cap 16
 
 **Age 2**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 16.
 
-**Prerequisites:** [House level 15 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-15-cap).
+**Prerequisites:** [House Level Cap 15](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-15).
 
 **Quest:** Sell 292,005 resource units (net of purchases).
 
-## Player upgrade 6
-
-**Age 2**
-
-Advertised all-role bonus: All roles have 5% more health; **currently does not affect citizen statistics**.
-
-**Prerequisites:** [House level 15 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-15-cap).
-
-**Quest:** Kill 750 enemies.
-
-## House level 17 cap
+## House Level Cap 17
 
 **Age 2**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 17.
 
-**Prerequisites:** [House level 16 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-16-cap).
+**Prerequisites:** [House Level Cap 16](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-16).
 
 **Quest:** Sell 438,008 resource units (net of purchases).
 
-## House level 18 cap
+## House Level Cap 18
 
 **Age 2**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 18.
 
-**Prerequisites:** [House level 17 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-17-cap).
+**Prerequisites:** [House Level Cap 17](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-17).
 
 **Quest:** Sell 657,012 resource units (net of purchases).
 
-## House level 19 cap
+## Citizen Health 4
 
 **Age 2**
 
-[House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 19.
+All professions: maximum health +5%.
 
-**Prerequisites:** [House level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-18-cap).
+**Prerequisites:** [House Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-18); [Citizen Health 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#citizen-health-3).
 
-**Quest:** Sell 985,518 resource units (net of purchases).
+**Quest:** Kill 1,000 enemies.
 
-## House upgrade 4
+## House Discount 4
 
 **Age 2**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) costs reduced by 5%.
 
-**Prerequisites:** [House level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-18-cap).
+**Prerequisites:** [House Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-18); [House Discount 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-discount-3).
 
 **Quest:** Kill 5 goblin boss; Kill 100 goblin.
 
-## Player upgrade 7
+## House Level Cap 19
 
 **Age 2**
 
-Advertised all-role bonus: All roles have 5% more defense; **currently does not affect citizen statistics**.
+[House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 19.
 
-**Prerequisites:** [House level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-18-cap).
+**Prerequisites:** [House Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-18).
 
-**Quest:** Kill 1,000 enemies.
+**Quest:** Sell 985,518 resource units (net of purchases).
 
-## House level 20 cap
+## House Level Cap 20
 
 **Age 2**
 
 [House](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-House) maximum level 20.
 
-**Prerequisites:** [House level 19 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-19-cap).
+**Prerequisites:** [House Level Cap 19](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-19).
 
 **Quest:** Sell 1,478,277 resource units (net of purchases).
 
-## Player upgrade 8
+## Citizen Movement 2
 
 **Age 2**
 
-Advertised all-role bonus: All roles move 2% faster; **currently does not affect citizen statistics**.
+All professions: movement speed +2%.
 
-**Prerequisites:** [House level 20 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-20-cap).
+**Prerequisites:** [House Level Cap 20](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#house-level-cap-20); [Citizen Movement 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Housing-and-Citizens#citizen-movement-1).
 
 **Quest:** Kill 1,500 enemies.

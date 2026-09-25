@@ -10,11 +10,11 @@ Follow the prerequisite links to plan your route. An entry marked **Granted at t
 
 Unlock [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill).
 
-**Prerequisites:** [Unlock Town Hall](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Town-Hall-and-Ages#unlock-town-hall).
+**Prerequisites:** None.
 
 **Quest:** already granted; no objective needs completing in a new town.
 
-## Windmill level 2 cap
+## Windmill Level Cap 2
 
 **Age 1**
 
@@ -24,302 +24,302 @@ Unlock [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Buildi
 
 **Quest:** Collect 10 Food.
 
-## Windmill level 3 cap
+## Windmill Level Cap 3
 
 **Age 1**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 3.
 
-**Prerequisites:** [Windmill level 2 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-2-cap).
+**Prerequisites:** [Windmill Level Cap 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-2).
 
 **Quest:** Collect 15 Food.
 
-## Gatherer upgrade 1
+## Gatherer Work Speed 1
 
 **Age 1**
 
-[Gatherer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Gatherer) action speed +2%.
+[Gatherer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Gatherer) action time reduced by 2%.
 
-**Prerequisites:** [Windmill level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-3-cap).
+**Prerequisites:** [Windmill Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-3).
 
 **Quest:** Collect 500 Food.
 
-## Windmill level 4 cap
+## Windmill Discount 1
+
+**Age 1**
+
+[Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) costs reduced by 5%.
+
+**Prerequisites:** [Windmill Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-3).
+
+**Quest:** Collect 500 Food.
+
+## Windmill Level Cap 4
 
 **Age 1**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 4.
 
-**Prerequisites:** [Windmill level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-3-cap).
+**Prerequisites:** [Windmill Level Cap 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-3).
 
 **Quest:** Collect 23 Food.
 
-## Windmill upgrade 1
-
-**Age 1**
-
-[Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) costs reduced by 5%.
-
-**Prerequisites:** [Windmill level 3 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-3-cap).
-
-**Quest:** Collect 500 Food.
-
-## Windmill level 5 cap
+## Windmill Level Cap 5
 
 **Age 1**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 5.
 
-**Prerequisites:** [Windmill level 4 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-4-cap).
+**Prerequisites:** [Windmill Level Cap 4](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-4).
 
 **Quest:** Collect 35 Food.
 
-## Gatherer upgrade 2
+## Gatherer Yield 1
 
 **Age 1**
 
 [Gatherer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Gatherer) action output +5%.
 
-**Prerequisites:** [Windmill level 5 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-5-cap).
+**Prerequisites:** [Windmill Level Cap 5](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-5).
 
 **Quest:** Collect 750 Food.
 
-## Windmill level 6 cap
+## Windmill Level Cap 6
 
 **Age 1**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 6.
 
-**Prerequisites:** [Windmill level 5 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-5-cap).
+**Prerequisites:** [Windmill Level Cap 5](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-5).
 
 **Quest:** Collect 53 Food.
 
-## Windmill level 7 cap
+## Windmill Level Cap 7
 
 **Age 1**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 7.
 
-**Prerequisites:** [Windmill level 6 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-6-cap).
+**Prerequisites:** [Windmill Level Cap 6](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-6).
 
 **Quest:** Collect 80 Food.
 
-## Windmill level 8 cap
+## Windmill Level Cap 8
 
 **Age 1**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 8.
 
-**Prerequisites:** [Windmill level 7 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-7-cap).
+**Prerequisites:** [Windmill Level Cap 7](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-7).
 
 **Quest:** Collect 120 Food.
 
-## Gatherer upgrade 3
+## Gatherer Movement 1
 
 **Age 1**
 
 [Gatherer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Gatherer) movement speed +2%.
 
-**Prerequisites:** [Windmill level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-8-cap).
+**Prerequisites:** [Windmill Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-8).
 
 **Quest:** Collect 1,125 Food.
 
-## Windmill level 9 cap
+## Windmill Discount 2
+
+**Age 1**
+
+[Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) costs reduced by 5%.
+
+**Prerequisites:** [Windmill Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-8); [Windmill Discount 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-discount-1).
+
+**Quest:** Collect 5,000 Food.
+
+## Windmill Level Cap 9
 
 **Age 1**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 9.
 
-**Prerequisites:** [Windmill level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-8-cap).
+**Prerequisites:** [Windmill Level Cap 8](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-8).
 
 **Quest:** Collect 180 Food.
 
-## Windmill upgrade 2
-
-**Age 1**
-
-[Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) costs reduced by 5%.
-
-**Prerequisites:** [Windmill level 8 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-8-cap).
-
-**Quest:** Collect 5,000 Food.
-
-## Windmill level 10 cap
+## Windmill Level Cap 10
 
 **Age 1**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 10.
 
-**Prerequisites:** [Windmill level 9 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-9-cap).
+**Prerequisites:** [Windmill Level Cap 9](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-9).
 
 **Quest:** Collect 270 Food.
 
-## Gatherer upgrade 4
+## Gatherer Yield 2
 
-**Age 2**
+**Age 1**
 
 [Gatherer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Gatherer) action output +5%.
 
-**Prerequisites:** [Windmill level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-10-cap).
+**Prerequisites:** [Windmill Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-10); [Gatherer Yield 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#gatherer-yield-1).
 
 **Quest:** Collect 1,688 Food.
 
-## Windmill level 11 cap
+## Windmill Level Cap 11
 
 **Age 2**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 11; [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) can advance its appearance to Age 2 when its required level is reached.
 
-**Prerequisites:** [Windmill level 10 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-10-cap).
+**Prerequisites:** [Windmill Level Cap 10](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-10).
 
 **Quest:** Collect 405 Food.
 
-## Windmill level 12 cap
+## Windmill Level Cap 12
 
 **Age 2**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 12.
 
-**Prerequisites:** [Windmill level 11 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-11-cap).
+**Prerequisites:** [Windmill Level Cap 11](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-11).
 
 **Quest:** Collect 608 Food.
 
-## Windmill level 13 cap
+## Windmill Level Cap 13
 
 **Age 2**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 13.
 
-**Prerequisites:** [Windmill level 12 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-12-cap).
+**Prerequisites:** [Windmill Level Cap 12](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-12).
 
 **Quest:** Collect 912 Food.
 
-## Gatherer upgrade 5
+## Gatherer Work Speed 2
 
 **Age 2**
 
-[Gatherer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Gatherer) action speed +2%.
+[Gatherer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Gatherer) action time reduced by 2%.
 
-**Prerequisites:** [Windmill level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-13-cap).
+**Prerequisites:** [Windmill Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-13); [Gatherer Work Speed 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#gatherer-work-speed-1).
 
 **Quest:** Collect 2,532 Food.
 
-## Windmill level 14 cap
+## Windmill Discount 3
+
+**Age 2**
+
+[Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) costs reduced by 5%.
+
+**Prerequisites:** [Windmill Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-13); [Windmill Discount 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-discount-2).
+
+**Quest:** Collect 15,000 Food.
+
+## Windmill Level Cap 14
 
 **Age 2**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 14.
 
-**Prerequisites:** [Windmill level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-13-cap).
+**Prerequisites:** [Windmill Level Cap 13](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-13).
 
 **Quest:** Collect 1,368 Food.
 
-## Windmill upgrade 3
-
-**Age 2**
-
-[Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) costs reduced by 5%.
-
-**Prerequisites:** [Windmill level 13 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-13-cap).
-
-**Quest:** Collect 15,000 Food.
-
-## Windmill level 15 cap
+## Windmill Level Cap 15
 
 **Age 2**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 15.
 
-**Prerequisites:** [Windmill level 14 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-14-cap).
+**Prerequisites:** [Windmill Level Cap 14](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-14).
 
 **Quest:** Collect 2,052 Food.
 
-## Gatherer upgrade 6
+## Gatherer Yield 3
 
 **Age 2**
 
 [Gatherer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Gatherer) action output +5%.
 
-**Prerequisites:** [Windmill level 15 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-15-cap).
+**Prerequisites:** [Windmill Level Cap 15](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-15); [Gatherer Yield 2](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#gatherer-yield-2).
 
 **Quest:** Collect 3,798 Food.
 
-## Windmill level 16 cap
+## Windmill Level Cap 16
 
 **Age 2**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 16.
 
-**Prerequisites:** [Windmill level 15 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-15-cap).
+**Prerequisites:** [Windmill Level Cap 15](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-15).
 
 **Quest:** Collect 3,078 Food.
 
-## Windmill level 17 cap
+## Windmill Level Cap 17
 
 **Age 2**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 17.
 
-**Prerequisites:** [Windmill level 16 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-16-cap).
+**Prerequisites:** [Windmill Level Cap 16](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-16).
 
 **Quest:** Collect 4,617 Food.
 
-## Windmill level 18 cap
+## Windmill Level Cap 18
 
 **Age 2**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 18.
 
-**Prerequisites:** [Windmill level 17 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-17-cap).
+**Prerequisites:** [Windmill Level Cap 17](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-17).
 
 **Quest:** Collect 6,926 Food.
 
-## Gatherer upgrade 7
+## Gatherer Movement 2
 
 **Age 2**
 
 [Gatherer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Gatherer) movement speed +2%.
 
-**Prerequisites:** [Windmill level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-18-cap).
+**Prerequisites:** [Windmill Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-18); [Gatherer Movement 1](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#gatherer-movement-1).
 
 **Quest:** Collect 5,697 Food.
 
-## Windmill level 19 cap
-
-**Age 2**
-
-[Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 19.
-
-**Prerequisites:** [Windmill level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-18-cap).
-
-**Quest:** Collect 10,389 Food.
-
-## Windmill upgrade 4
+## Windmill Discount 4
 
 **Age 2**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) costs reduced by 5%.
 
-**Prerequisites:** [Windmill level 18 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-18-cap).
+**Prerequisites:** [Windmill Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-18); [Windmill Discount 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-discount-3).
 
 **Quest:** Collect 32,500 Food.
 
-## Windmill level 20 cap
+## Windmill Level Cap 19
+
+**Age 2**
+
+[Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 19.
+
+**Prerequisites:** [Windmill Level Cap 18](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-18).
+
+**Quest:** Collect 10,389 Food.
+
+## Windmill Level Cap 20
 
 **Age 2**
 
 [Windmill](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Building-Windmill) maximum level 20.
 
-**Prerequisites:** [Windmill level 19 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-19-cap).
+**Prerequisites:** [Windmill Level Cap 19](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-19).
 
 **Quest:** Collect 15,584 Food.
 
-## Gatherer upgrade 9
+## Gatherer Yield 4
 
 **Age 2**
 
 [Gatherer](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Role-Gatherer) action output +5%.
 
-**Prerequisites:** [Windmill level 20 cap](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-20-cap).
+**Prerequisites:** [Windmill Level Cap 20](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#windmill-level-cap-20); [Gatherer Yield 3](https://github.com/HumanBeanGames/Stream-Town-Bevy/wiki/Technology-Windmill-and-Gatherer#gatherer-yield-3).
 
 **Quest:** Collect 8,546 Food.

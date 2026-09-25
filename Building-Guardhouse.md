@@ -19,7 +19,7 @@ Command name: **`Guardhouse`**. Inspect an existing instance with `!bid Guardhou
 | Level 1 maximum health | 150 |
 | Placement footprint | 3 × 3 base units before rotation |
 | Health per further level | +20% of base health, rounded down |
-| Highest level cap in current tree | 3 (requires its research) |
+| Highest level cap in current tree | 20 (requires its research) |
 | Cost to upgrade to level T | 50% × (T − 1) of base cost, before discounts |
 
 The placement footprint includes required clearance; it is not a promise that every part of that rectangle blocks walking. Rotation swaps its width and depth.
